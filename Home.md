@@ -20,6 +20,7 @@
 * How to use with third-party log visualisation tools
 * How to blacklist certain routes
 * How to customise mime types
+* How to use a custom middleware stack
 
 ## Views
 
