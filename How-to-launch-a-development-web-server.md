@@ -1,4 +1,4 @@
-How to serve a static web site.
+This example will serve your current project as a static web site.
 
 1. Install local-web-server
 
