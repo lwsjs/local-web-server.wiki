@@ -1,3 +1,7 @@
+## General
+
+* About local-web-server
+
 ## Server
 
 * Launch a simple HTTP development web server
@@ -7,7 +11,7 @@
 ## Applications
 
 * How to serve a Single Page Application
-* How to mock a REST API or microservice
+* How to prototype a REST API or microservice
 * How to launch a custom application
 
 ## Middleware
@@ -19,8 +23,15 @@
 
 ## Views
 
-- How to see and filter verbose debugging output
+* How to filter verbose debugging output
+
+## Extend
+
+* How to create a middleware package
+* How to create a view package
+* How to create a server package
 
 ## Misc
 
 * How to distribute with your project
+
