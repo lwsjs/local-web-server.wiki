@@ -1,3 +1,5 @@
+How to serve a static web site.
+
 1. Install local-web-server
 
   ```

@@ -4,7 +4,7 @@ Tested on Chrome on macOS.
 
 1. Install openssl.
 
-  `$ brew install openssl`
+    `$ brew install openssl`
 
 1. Create an openssl config file, save it as `openssl.cnf`.
 

@@ -1,1 +1,3 @@
-Welcome to the local-web-server wiki!
+## Basics
+
+* How to serve a static website
