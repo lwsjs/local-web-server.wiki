@@ -5,7 +5,7 @@
 ## Server
 
 * [Launch a simple HTTP development web server](https://github.com/lwsjs/local-web-server/wiki/How-to-launch-a-development-web-server)
-* Launch a secure HTTPS development web server
+* [Launch a secure HTTPS development web server](https://github.com/lwsjs/local-web-server/wiki/How-to-launch-a-secure-local-web-server-(HTTPS))
 * Launch a secure HTTP2 development web server
 
 ## Applications
