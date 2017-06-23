@@ -6,7 +6,7 @@ This example will serve your current project as a static web site.
     $ cd example-project
     ```
 
-1. Install local-web-server and lws-http2
+1. Install local-web-server and [lws-http2](https://github.com/lwsjs/http2).
 
     ```
     $ npm install local-web-server lws-http2 --save-dev
