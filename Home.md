@@ -21,6 +21,7 @@
 * How to blacklist certain routes
 * How to customise mime types
 * How to use a custom middleware stack
+* How to experiment with different cache settings
 
 ## Views
 
