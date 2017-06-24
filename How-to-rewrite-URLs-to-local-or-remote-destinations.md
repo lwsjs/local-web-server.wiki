@@ -34,7 +34,7 @@ Map local requests for repo data to the Github API:
 $ ws --rewrite '/:user/repos/:name -> https://api.github.com/repos/:user/:name'
 ```
 
-[Example](https://github.com/lwsjs/local-web-server/tree/master/example/rewrite).
+See [path-to-regexp](https://github.com/pillarjs/path-to-regexp#parameters) for the `from` route syntax.
 
 Config example
 
