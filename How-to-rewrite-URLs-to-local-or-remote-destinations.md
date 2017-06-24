@@ -35,3 +35,16 @@ $ ws --rewrite '/:user/repos/:name -> https://api.github.com/repos/:user/:name'
 ```
 
 [Example](https://github.com/lwsjs/local-web-server/tree/master/example/rewrite).
+
+Config example
+
+```js
+{
+  rewrite: [
+    { from: "/css/*", "to": "/build/styles/$1" },
+    { from: "/npm/*", "to": "http://registry.npmjs.org/$1" },
+    { from: "/broken/*", "to": "http://localhost:9999" },
+    { from: "/:user/repos/:name", "to": "https://api.github.com/repos/:user/:name" }
+  ]
+}
+```
