@@ -17,6 +17,7 @@
 ## Middleware
 
 * How to output an access log
+* [How to rewrite URLs to local or remote destinations](https://github.com/lwsjs/local-web-server/wiki/How-to-rewrite-URLs-to-local-or-remote-destinations)
 * How to use with third-party log visualisation tools
 * How to blacklist certain routes
 * How to customise mime types
