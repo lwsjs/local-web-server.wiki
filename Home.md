@@ -10,9 +10,9 @@
 
 ## Applications
 
-* How to serve a Single Page Application
-* How to prototype a REST API or microservice
-* How to launch a custom application
+* How to build a Single Page Application
+* How to build a REST API or microservice
+* How to build a websocket service
 
 ## Middleware
 
