@@ -19,7 +19,7 @@
 * How to output an access log
 * [How to rewrite URLs to local or remote destinations](https://github.com/lwsjs/local-web-server/wiki/How-to-rewrite-URLs-to-local-or-remote-destinations)
 * How to use with third-party log visualisation tools
-* How to blacklist certain routes
+* [How to blacklist certain routes](https://github.com/lwsjs/local-web-server/wiki/How-to-blacklist-certain-routes)
 * How to customise mime types
 * [How to configure Cross-Origin Resource Sharing (CORS)](https://github.com/lwsjs/local-web-server/wiki/How-to-configure-Cross-Origin-Resource-Sharing-(CORS))
 * How to use a custom middleware stack
