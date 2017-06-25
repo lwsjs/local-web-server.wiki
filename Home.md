@@ -1,6 +1,6 @@
 ## General
 
-* About local-web-server
+* How does local-web-server work?
 
 ## Server
 
