@@ -24,6 +24,7 @@
 * [How to configure Cross-Origin Resource Sharing (CORS)](https://github.com/lwsjs/local-web-server/wiki/How-to-configure-Cross-Origin-Resource-Sharing-(CORS))
 * How to use a custom middleware stack
 * How to experiment with different cache settings
+* [How to use HTTP Conditional Requests](https://github.com/lwsjs/local-web-server/wiki/How-to-use-HTTP-Conditional-Requests)
 
 ## Views
 
