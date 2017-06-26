@@ -28,6 +28,7 @@
 * How to use a custom middleware stack
 * How to experiment with different cache settings
 * [How to use HTTP Conditional Requests](https://github.com/lwsjs/local-web-server/wiki/How-to-use-HTTP-Conditional-Requests)
+* Middleware list
 
 ## Views
 
