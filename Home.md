@@ -1,24 +1,27 @@
+*This documentation is a work in progress.*
+
 ## General
 
-* How does local-web-server work?
+* [CLI usage options](https://github.com/lwsjs/local-web-server/wiki/CLI-usage)
 
 ## Server
 
 * [Launch a simple HTTP development web server](https://github.com/lwsjs/local-web-server/wiki/How-to-launch-a-development-web-server)
 * [Launch a secure HTTPS development web server](https://github.com/lwsjs/local-web-server/wiki/How-to-launch-a-secure-local-web-server-(HTTPS))
+    * [How to get the "green padlock"](https://github.com/lwsjs/local-web-server/wiki/How-to-get-the-green-padlock)
 * [Launch a secure HTTP2 development web server](https://github.com/lwsjs/local-web-server/wiki/How-to-launch-a-HTTP2-development-web-server)
 
 ## Applications
 
-* How to build a Single Page Application
-* How to build a REST API or microservice
+* [How to build a Single Page Application](https://github.com/lwsjs/local-web-server/wiki/How-to-serve-a-Single-Page-Application-(SPA))
+* [How to build a REST API or microservice](https://github.com/lwsjs/local-web-server/wiki/How-to-mock-a-REST-API,-web-service-or-any-response)
 * How to build a websocket service
 
 ## Middleware
 
 * How to output an access log
-* [How to rewrite URLs to local or remote destinations](https://github.com/lwsjs/local-web-server/wiki/How-to-rewrite-URLs-to-local-or-remote-destinations)
 * How to use with third-party log visualisation tools
+* [How to rewrite URLs to local or remote destinations](https://github.com/lwsjs/local-web-server/wiki/How-to-rewrite-URLs-to-local-or-remote-destinations)
 * [How to blacklist certain routes](https://github.com/lwsjs/local-web-server/wiki/How-to-blacklist-certain-routes)
 * How to customise mime types
 * [How to configure Cross-Origin Resource Sharing (CORS)](https://github.com/lwsjs/local-web-server/wiki/How-to-configure-Cross-Origin-Resource-Sharing-(CORS))
@@ -40,3 +43,4 @@
 
 * How to distribute with your project
 * How to use local-web-server programmatically
+* How does local-web-server work?
