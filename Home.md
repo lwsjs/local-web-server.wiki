@@ -19,6 +19,7 @@
 
 ## Middleware
 
+* The `--stack` options and middleware order
 * How to output an access log
 * How to use with third-party log visualisation tools
 * [How to rewrite URLs to local or remote destinations](https://github.com/lwsjs/local-web-server/wiki/How-to-rewrite-URLs-to-local-or-remote-destinations)
