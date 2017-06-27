@@ -3,6 +3,7 @@
 ## General
 
 * [CLI usage options](https://github.com/lwsjs/local-web-server/wiki/CLI-usage)
+* [Configuration Management](https://github.com/lwsjs/local-web-server/wiki/Configuration-Management)
 
 ## Server
 
