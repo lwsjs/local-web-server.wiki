@@ -1,16 +1,12 @@
 *This documentation is a work in progress.*
 
-## General
-
-* [CLI usage options](https://github.com/lwsjs/local-web-server/wiki/CLI-usage)
-* [Configuration Management](https://github.com/lwsjs/local-web-server/wiki/Configuration-Management)
-
-## Server
+## The Basics
 
 * [Launch a simple HTTP development web server](https://github.com/lwsjs/local-web-server/wiki/How-to-launch-a-development-web-server)
 * [Launch a secure HTTPS development web server](https://github.com/lwsjs/local-web-server/wiki/How-to-launch-a-secure-local-web-server-(HTTPS))
     * [How to get the "green padlock" with a self-signed certificate](https://github.com/lwsjs/local-web-server/wiki/How-to-get-the-green-padlock-with-a-self-signed-certificate)
 * [Launch a secure HTTP2 development web server](https://github.com/lwsjs/local-web-server/wiki/How-to-launch-a-HTTP2-development-web-server)
+* [Configuration Management](https://github.com/lwsjs/local-web-server/wiki/Configuration-Management)
 
 ## Applications
 
@@ -47,3 +43,4 @@
 * How to distribute with your project
 * How to use local-web-server programmatically
 * How does local-web-server work?
+* [CLI usage options](https://github.com/lwsjs/local-web-server/wiki/CLI-usage)
