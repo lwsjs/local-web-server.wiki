@@ -4,7 +4,7 @@
 
 * [Launch a simple HTTP development web server](https://github.com/lwsjs/local-web-server/wiki/How-to-launch-a-development-web-server)
 * [Launch a secure HTTPS development web server](https://github.com/lwsjs/local-web-server/wiki/How-to-launch-a-secure-local-web-server-(HTTPS))
-    * [How to get the "green padlock" with your own self-signed certificate](https://github.com/lwsjs/local-web-server/wiki/How-to-get-the-green-padlock-with-a-self-signed-certificate)
+    * [How to get the "green padlock" with a new self-signed certificate](https://github.com/lwsjs/local-web-server/wiki/How-to-get-the-green-padlock-with-a-self-signed-certificate)
     * How to get the "green padlock" using the local-web-server certificate
 * [Launch a secure HTTP2 development web server](https://github.com/lwsjs/local-web-server/wiki/How-to-launch-a-HTTP2-development-web-server)
 * [Configuration Management](https://github.com/lwsjs/local-web-server/wiki/Configuration-Management)
