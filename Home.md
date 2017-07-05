@@ -28,6 +28,12 @@
 * [How to use HTTP Conditional Requests](https://github.com/lwsjs/local-web-server/wiki/How-to-use-HTTP-Conditional-Requests)
 * Middleware list
 
+## Mocks
+* How to mock a RESTful HTTP API
+* How to mock a SSE service
+* How to mock a WebSocket service
+* How to mock a file upload service
+
 ## Views
 
 * How to filter verbose debugging output
