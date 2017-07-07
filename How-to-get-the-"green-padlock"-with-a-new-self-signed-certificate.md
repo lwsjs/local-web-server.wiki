@@ -1,12 +1,12 @@
 Tested on Chrome on macOS.
 
-## Steps
+### Create a new self-signed certificate
 
 1. Install openssl.
 
     `$ brew install openssl`
 
-1. Create an openssl config file, save it as `openssl.cnf`.
+1. Create an openssl config file, save it as `openssl.cnf`. The variables you might want to change are those within the `[ req_distinguished_name ]` section and the `DNS.2` value which you typically want set to your machine's fully-qualified domain name.
 
     ```
     [req]
@@ -43,22 +43,26 @@ Tested on Chrome on macOS.
 
     `$ openssl req -new -nodes -sha256 -key private-key.pem -out lws-csr.pem -config openssl.cnf`
 
-1. Create a self-signed certificate
+1. Sign the certificate yourself (rather than via a known Certificate Authority)
 
     `$ openssl x509 -req -sha256 -in lws-csr.pem -signkey private-key.pem -out lws-cert.pem -extfile openssl.cnf -extensions v3_req`
 
-1. Set macOS to always trust the certificate.
+### Trust the certificate (macOS)
 
-    1. Open Keychain Assistant
-    1. Import the certificate
-    1. Open it and select "Always trust"
+You must add the new certificate to your machine's trusted certificate store. On macOS, this is done via the Keychain Assistant.
 
-1. Launch lws
+1. Open Keychain Assistant
+1. Import the certificate
+1. Open it and select "Always trust"
 
-    ```
-    $ lws --key private-key.pem --cert lws-cert.pem
-    Serving at https://mbp.local:7990, https://127.0.0.1:7990, https://192.168.0.100:7990
-    ```
+### Launch the secure server
+
+```
+$ lws --key private-key.pem --cert lws-cert.pem
+Serving at https://mbp.local:8000, https://127.0.0.1:8000, https://192.168.0.100:8000
+```
+
+If you navigate to `https://127.0.0.1:8000` you will now see the green lock.
 
 ## Notes
 
