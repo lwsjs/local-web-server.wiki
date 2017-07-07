@@ -11,18 +11,6 @@
 
 ## Plugins
 
-### Server 
-
-Custom servers can be supplied via the `--server` option. 
-
-* [Launch a secure HTTP2 development web server](https://github.com/lwsjs/local-web-server/wiki/How-to-launch-a-HTTP2-development-web-server)
-
-### Middleware
-
-
-
-### Custom
-
 * How to create a middleware package
 * How to create a view package
 * How to create a server package
@@ -31,6 +19,7 @@ Custom servers can be supplied via the `--server` option.
 
 * [How to serve a Single Page Application](https://github.com/lwsjs/local-web-server/wiki/How-to-serve-a-Single-Page-Application-(SPA))
 * [How to mock a RESTful or Microservice HTTP API](https://github.com/lwsjs/local-web-server/wiki/How-to-mock-a-REST-API,-web-service-or-any-response)
+* [How to launch a secure HTTP2 development web server](https://github.com/lwsjs/local-web-server/wiki/How-to-launch-a-HTTP2-development-web-server)
 * How to mock a SSE service
 * How to mock a WebSocket service
 * How to mock a file upload service
