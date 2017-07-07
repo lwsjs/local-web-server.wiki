@@ -7,7 +7,7 @@
     * [How to get the "green padlock" using the built-in certificate](https://github.com/lwsjs/local-web-server/wiki/How-to-get-the-%22green-padlock%22-using-the-built-in-certificate)
     * [How to get the "green padlock" using a new self-signed certificate](https://github.com/lwsjs/local-web-server/wiki/How-to-get-the-%22green-padlock%22-with-a-new-self-signed-certificate)
 * [Configuration Management](https://github.com/lwsjs/local-web-server/wiki/Configuration-Management)
-* Built-in middleware, the `--stack` and middleware order
+* [Built-in middleware, the `--stack` and middleware order](https://github.com/lwsjs/local-web-server/wiki/Built-in-middleware,-the-stack-and-middleware-order)
 
 ## Plugins
 
