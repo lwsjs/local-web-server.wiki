@@ -8,7 +8,9 @@
     * [How to get the "green padlock" using the built-in certificate](https://github.com/lwsjs/local-web-server/wiki/How-to-get-the-%22green-padlock%22-using-the-built-in-certificate)
 * [Configuration Management](https://github.com/lwsjs/local-web-server/wiki/Configuration-Management)
 
-## Server extensions
+## Plugins
+
+### Server 
 
 Custom servers can be supplied via the `--server` option. 
 
