@@ -4,23 +4,16 @@
 
 * [lws](#module_lws)
     * [Lws](#exp_module_lws--Lws) ⏏
-        * [.server](#module_lws--Lws.Lws+server) : <code>HTTPServer</code> \| <code>HTTPSServer</code>
-        * [.launch([options])](#module_lws--Lws+launch)
+        * [.create([options])](#module_lws--Lws+create)
 
 <a name="exp_module_lws--Lws"></a>
 
 ### Lws ⏏
 **Kind**: Exported class  
-<a name="module_lws--Lws.Lws+server"></a>
+<a name="module_lws--Lws+create"></a>
 
-#### lws.server : <code>HTTPServer</code> \| <code>HTTPSServer</code>
-Server instance.
-
-**Kind**: instance property of [<code>Lws</code>](#exp_module_lws--Lws)  
-<a name="module_lws--Lws+launch"></a>
-
-#### lws.launch([options])
-Launch a server.
+#### lws.create([options])
+Create a listening server.
 
 **Kind**: instance method of [<code>Lws</code>](#exp_module_lws--Lws)  
 
