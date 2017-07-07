@@ -18,3 +18,5 @@ This example will serve your current project as a static web site.
   $ ws
   Serving at http://mbp.local:8000, http://127.0.0.1:8000, http://192.168.0.100:8000
   ```
+
+4. Navigating to one of the listed URLs will render a directory listing or your `index.html`, if that file exists.
