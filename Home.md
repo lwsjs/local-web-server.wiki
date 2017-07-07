@@ -7,6 +7,7 @@
     * [How to get the "green padlock" using the built-in certificate](https://github.com/lwsjs/local-web-server/wiki/How-to-get-the-%22green-padlock%22-using-the-built-in-certificate)
     * [How to get the "green padlock" using a new self-signed certificate](https://github.com/lwsjs/local-web-server/wiki/How-to-get-the-%22green-padlock%22-with-a-new-self-signed-certificate)
 * [Configuration Management](https://github.com/lwsjs/local-web-server/wiki/Configuration-Management)
+* Built-in middleware, the `--stack` and middleware order
 
 ## Plugins
 
@@ -16,17 +17,10 @@ Custom servers can be supplied via the `--server` option.
 
 * [Launch a secure HTTP2 development web server](https://github.com/lwsjs/local-web-server/wiki/How-to-launch-a-HTTP2-development-web-server)
 
-## Applications
+### Middleware
 
-* [How to build a Single Page Application](https://github.com/lwsjs/local-web-server/wiki/How-to-serve-a-Single-Page-Application-(SPA))
-* [How to build a REST API or microservice](https://github.com/lwsjs/local-web-server/wiki/How-to-mock-a-REST-API,-web-service-or-any-response)
-* How to build a websocket service
-
-## Middleware
-
-* The `--stack` options and middleware order
-* How to output an access log
-* How to use with third-party log visualisation tools
+* [How to output an access log](https://github.com/lwsjs/local-web-server/wiki/How-to-output-an-access-log)
+* [How to visualise access logs with third-party tools](https://github.com/lwsjs/local-web-server/wiki/How-to-visualise-access-logs-with-third-party-tools)
 * [How to rewrite URLs to local or remote destinations](https://github.com/lwsjs/local-web-server/wiki/How-to-rewrite-URLs-to-local-or-remote-destinations)
 * [How to blacklist certain routes](https://github.com/lwsjs/local-web-server/wiki/How-to-blacklist-certain-routes)
 * How to customise mime types
@@ -36,8 +30,16 @@ Custom servers can be supplied via the `--server` option.
 * [How to use HTTP Conditional Requests](https://github.com/lwsjs/local-web-server/wiki/How-to-use-HTTP-Conditional-Requests)
 * Middleware list
 
-## Mocks
-* How to mock a RESTful HTTP API
+### Custom
+
+* How to create a middleware package
+* How to create a view package
+* How to create a server package
+
+## Tutorials
+
+* [How to serve a Single Page Application](https://github.com/lwsjs/local-web-server/wiki/How-to-serve-a-Single-Page-Application-(SPA))
+* [How to mock a RESTful or Microservice HTTP API](https://github.com/lwsjs/local-web-server/wiki/How-to-mock-a-REST-API,-web-service-or-any-response)
 * How to mock a SSE service
 * How to mock a WebSocket service
 * How to mock a file upload service
@@ -45,12 +47,6 @@ Custom servers can be supplied via the `--server` option.
 ## Views
 
 * How to filter verbose debugging output
-
-## Extend
-
-* How to create a middleware package
-* How to create a view package
-* How to create a server package
 
 ## Misc
 
