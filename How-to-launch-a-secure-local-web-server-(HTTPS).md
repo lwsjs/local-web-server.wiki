@@ -1,16 +1,30 @@
-Some modern techs (ServiceWorker, any `MediaDevices.getUserMedia()` request etc.) *must* be served from a secure origin (HTTPS). To launch an HTTPS server, supply a `--key` and `--cert` to local-web-server, for example:
+Some modern techs (HTTP2, ServiceWorker, `MediaDevices.getUserMedia()` etc.) *must* be served from a secure origin (HTTPS). To launch an HTTPS server, you must supply either: 
 
-```
-$ ws --key server.key --cert server.crt
-```
+* the `--https` flag
+* `--key` and `--cert` files
+* a `--pfx` file
 
-Alternatively, use PFX file:
+The quickest method is to use the `https` flag, this will use the private key and certificate chain supplied with local-web-server. This example will serve your current project as a secure, static web site.
 
-```
-$ ws --pfx server.pfx
-```
+1. Install local-web-server
 
-If you don't have a key and certificate it's trivial to create them.
+  ```
+  $ npm install -g local-web-server
+  ```
 
-### Built-in certificate
-As a quick win, you can run `ws` with the `https` flag. This will launch an HTTPS server using a [built-in certificate](https://github.com/lwsjs/lws/tree/master/ssl) registered to the domains `127.0.0.1` and `localhost`.
+2. Navigate into to your project
+
+  ```
+  $ cd example-project
+  ```
+
+3. Launch the secure webserver. By default it hosts your project as a static site.
+
+  ```
+  $ ws --https
+  Serving at https://mbp.local:8000, https://127.0.0.1:8000, https://192.168.0.100:8000
+  ```
+
+4. Navigating to one of the listed URLs will render a directory listing or your `index.html`, if that file exists.
+
+Next, read the guide on how to get the "green lock". 
