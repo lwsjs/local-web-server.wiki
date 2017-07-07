@@ -3,7 +3,7 @@ This example will serve your current project as a static web site.
 1. Install local-web-server
 
   ```
-  $ npm install local-web-server --save-dev
+  $ npm install -g local-web-server
   ```
 
 2. Navigate into to your project
