@@ -19,16 +19,7 @@ Custom servers can be supplied via the `--server` option.
 
 ### Middleware
 
-* [How to output an access log](https://github.com/lwsjs/local-web-server/wiki/How-to-output-an-access-log)
-* [How to visualise access logs with third-party tools](https://github.com/lwsjs/local-web-server/wiki/How-to-visualise-access-logs-with-third-party-tools)
-* [How to rewrite URLs to local or remote destinations](https://github.com/lwsjs/local-web-server/wiki/How-to-rewrite-URLs-to-local-or-remote-destinations)
-* [How to blacklist certain routes](https://github.com/lwsjs/local-web-server/wiki/How-to-blacklist-certain-routes)
-* How to customise mime types
-* [How to configure Cross-Origin Resource Sharing (CORS)](https://github.com/lwsjs/local-web-server/wiki/How-to-configure-Cross-Origin-Resource-Sharing-(CORS))
-* How to use a custom middleware stack
-* How to experiment with different cache settings
-* [How to use HTTP Conditional Requests](https://github.com/lwsjs/local-web-server/wiki/How-to-use-HTTP-Conditional-Requests)
-* Middleware list
+
 
 ### Custom
 
@@ -43,6 +34,14 @@ Custom servers can be supplied via the `--server` option.
 * How to mock a SSE service
 * How to mock a WebSocket service
 * How to mock a file upload service
+* [How to output an access log](https://github.com/lwsjs/local-web-server/wiki/How-to-output-an-access-log)
+* [How to visualise access logs with third-party tools](https://github.com/lwsjs/local-web-server/wiki/How-to-visualise-access-logs-with-third-party-tools)
+* [How to rewrite URLs to local or remote destinations](https://github.com/lwsjs/local-web-server/wiki/How-to-rewrite-URLs-to-local-or-remote-destinations)
+* [How to blacklist certain routes](https://github.com/lwsjs/local-web-server/wiki/How-to-blacklist-certain-routes)
+* How to customise mime types
+* [How to configure Cross-Origin Resource Sharing (CORS)](https://github.com/lwsjs/local-web-server/wiki/How-to-configure-Cross-Origin-Resource-Sharing-(CORS))
+* How to experiment with different cache settings
+* [How to use HTTP Conditional Requests](https://github.com/lwsjs/local-web-server/wiki/How-to-use-HTTP-Conditional-Requests)
 
 ## Views
 
@@ -50,7 +49,7 @@ Custom servers can be supplied via the `--server` option.
 
 ## Misc
 
-* How to distribute with your project
-* How to use local-web-server programmatically
+* [How to distribute with your project](https://github.com/lwsjs/local-web-server/wiki/how-to-distribute-local-web-server-with-your-project)
+* [How to use local-web-server programmatically](https://github.com/lwsjs/local-web-server/wiki/API-reference)
 * How does local-web-server work?
 * [CLI usage options](https://github.com/lwsjs/local-web-server/wiki/CLI-usage)
