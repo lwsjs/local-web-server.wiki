@@ -1,4 +1,4 @@
-Tested on Chrome on macOS.
+Tested on Chrome on macOS. Feel free to add instructions to this page for Windows, Linux or other browsers.
 
 ### Create a new self-signed certificate
 
