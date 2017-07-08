@@ -32,6 +32,9 @@
 * How to experiment with different cache settings
 * [How to use HTTP Conditional Requests](https://github.com/lwsjs/local-web-server/wiki/How-to-use-HTTP-Conditional-Requests)
 
+### Creating Middleware
+* [How to access the body of an incoming request](https://github.com/lwsjs/local-web-server/wiki/How-to-access-the-body-of-an-incoming-request)
+
 ## Views
 
 * How to filter verbose debugging output
