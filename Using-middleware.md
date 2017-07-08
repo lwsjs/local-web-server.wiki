@@ -4,17 +4,17 @@ Each incoming request passes through your server's middleware stack. You may spe
 
 | Name               | Description |
 | ------------------ | ---- |
-| ↓ [BodyParser](https://github.com/lwsjs/body-parser) | Parses the request body, making `ctx.request.body` available to downstream middleware.|
-| ↓ [RequestMonitor](https://github.com/lwsjs/request-monitor) | Feeds traffic information to the `--verbose` output.|
+| ↓ [Body Parser](https://github.com/lwsjs/body-parser) | Parses the request body, making `ctx.request.body` available to downstream middleware.|
+| ↓ [Request Monitor](https://github.com/lwsjs/request-monitor) | Feeds traffic information to the `--verbose` output.|
 | ↓ [Log](https://github.com/lwsjs/log) | Outputs an access log or stats view to the console.|
 | ↓ [Cors](https://github.com/lwsjs/cors) | Support for adding Cross-Origin Resource Sharing (CORS) headers |
 | ↓ [Json](https://github.com/lwsjs/json) | Pretty-prints JSON responses. |
 | ↓ [Rewrite](https://github.com/lwsjs/rewrite) | URL Rewriting. Use to re-route requests to local or remote destinations.|
 | ↓ [Blacklist](https://github.com/lwsjs/blacklist) | Forbid access to sensitive or private resources|
-| ↓ [ConditionalGet](https://github.com/lwsjs/conditional-get) | Support for HTTP Conditional requests.|
+| ↓ [Conditional Get](https://github.com/lwsjs/conditional-get) | Support for HTTP Conditional requests.|
 | ↓ [Mime](https://github.com/lwsjs/mime) | Customise the mime-type returned with any static resource.|
 | ↓ [Compress](https://github.com/lwsjs/compress) | Compress responses using gzip.|
-| ↓ [MockResponse](https://github.com/lwsjs/mock-response) | Mock a response for any given request.|
+| ↓ [Mock Response](https://github.com/lwsjs/mock-response) | Mock a response for any given request.|
 | ↓ [SPA](https://github.com/lwsjs/spa) | Support for Single Page Applications.|
 | ↓ [Static](https://github.com/lwsjs/static) | Serves static files.|
 | ↓ [Index](https://github.com/lwsjs/index) | Serves directory listings.|
