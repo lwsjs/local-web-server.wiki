@@ -30,6 +30,7 @@
 
 * [How to serve a Single Page Application](https://github.com/lwsjs/local-web-server/wiki/How-to-serve-a-Single-Page-Application-(SPA))
 * [How to launch a secure HTTP2 development web server](https://github.com/lwsjs/local-web-server/wiki/How-to-launch-a-HTTP2-development-web-server)
+* [How to create a mock response](https://github.com/lwsjs/local-web-server/wiki/How-to-create-a-mock-response)
 * [How to mock a RESTful API](https://github.com/lwsjs/local-web-server/wiki/How-to-prototype-a-REST-API-using-Mock-Responses)
 * How to mock a SSE service
 * How to mock a WebSocket service
