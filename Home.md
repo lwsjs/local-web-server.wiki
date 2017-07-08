@@ -14,6 +14,9 @@
 * How to create a middleware package
 * How to create a view package
 * How to create a server package
+* Middleware plugin list
+* Server plugin list
+* Mocks list
 
 ## Tutorials
 
