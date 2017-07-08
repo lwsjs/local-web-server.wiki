@@ -21,6 +21,45 @@ Each incoming request passes through your server's middleware stack. You may spe
 
 Local-web-server uses [Koa](https://github.com/koajs/koa/) for its middleware stack. See [here](https://github.com/koajs/koa/blob/master/docs/guide.md) for a guide explaining how Koa middleware works and why stack order is significant. See [here](https://github.com/koajs/koa/blob/master/docs/api/context.md) for the `ctx` object documentation.
 
+## Using a personalised stack
+
+A personalised stack can be created by passing middleware module names to `--stack`. If all you need is to serve static files, the following command is all you need.
+
+```
+$ ws --stack lws-static
+Serving at http://mbp.local:8000, http://127.0.0.1:8000, http://192.168.0.100:8000
+```
+
+The `lws-` prefix in the module name is optional, the following command works the same.
+
+```
+$ ws --stack static
+Serving at http://mbp.local:8000, http://127.0.0.1:8000, http://192.168.0.100:8000
+```
+
+You may browse any file in the current folder, e.g. http://127.0.0.1:8000/README.md.
+
+## Middleware order
+
+## Middleware options
+
+Each middleware module may define command-line options - these will be shown on the usage guide. For example `ws --stack lws-static --help` would show 
+
+![usage](https://image.ibb.co/n9WLXv/Screen_Shot_2017_07_08_at_17_11_49.png)
+
+### Using config
+
+Add your preferred stack to the config file.
+
+```js
+// lws.config.js
+
+module.exports = {
+  stack: [ 'spa', 'static', 'index' ]
+}
+```
+
+
 View built-in middleware list
 
 ```
