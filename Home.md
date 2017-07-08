@@ -8,12 +8,21 @@
     * [How to get the "green padlock" using a new self-signed certificate](https://github.com/lwsjs/local-web-server/wiki/How-to-get-the-%22green-padlock%22-with-a-new-self-signed-certificate)
 * [Configuration Management](https://github.com/lwsjs/local-web-server/wiki/Configuration-Management)
 * [Using middleware](https://github.com/lwsjs/local-web-server/wiki/Using-middleware)
+* How to filter verbose debugging output
+* [How to distribute with your project](https://github.com/lwsjs/local-web-server/wiki/how-to-distribute-local-web-server-with-your-project)
+* [How to use local-web-server programmatically](https://github.com/lwsjs/local-web-server/wiki/API-reference)
+* How does local-web-server work?
+* [CLI usage options](https://github.com/lwsjs/local-web-server/wiki/CLI-usage)
+
+## Extending
+
+* How to create a middleware package
+    * [How to access the body of an incoming request](https://github.com/lwsjs/local-web-server/wiki/How-to-access-the-body-of-an-incoming-request)
+* How to create a view package
+* How to create a server package
 
 ## Plugins
 
-* How to create a middleware package
-* How to create a view package
-* How to create a server package
 * Middleware plugin list
 * Server plugin list
 * Mocks list
@@ -34,17 +43,3 @@
 * [How to configure Cross-Origin Resource Sharing (CORS)](https://github.com/lwsjs/local-web-server/wiki/How-to-configure-Cross-Origin-Resource-Sharing-(CORS))
 * How to experiment with different cache settings
 * [How to use HTTP Conditional Requests](https://github.com/lwsjs/local-web-server/wiki/How-to-use-HTTP-Conditional-Requests)
-
-### Creating Middleware
-* [How to access the body of an incoming request](https://github.com/lwsjs/local-web-server/wiki/How-to-access-the-body-of-an-incoming-request)
-
-## Views
-
-* How to filter verbose debugging output
-
-## Misc
-
-* [How to distribute with your project](https://github.com/lwsjs/local-web-server/wiki/how-to-distribute-local-web-server-with-your-project)
-* [How to use local-web-server programmatically](https://github.com/lwsjs/local-web-server/wiki/API-reference)
-* How does local-web-server work?
-* [CLI usage options](https://github.com/lwsjs/local-web-server/wiki/CLI-usage)
