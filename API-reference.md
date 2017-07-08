@@ -3,6 +3,7 @@
 ## local-web-server
 **Example**  
 ```js
+const LocalWebServer = require('local-web-server')
 const localWebServer = new LocalWebServer()
 const server = localWebServer.create({
   port: port,
