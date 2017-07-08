@@ -13,13 +13,6 @@
 * How does local-web-server work?
 * [CLI usage options](https://github.com/lwsjs/local-web-server/wiki/CLI-usage)
 
-## Extending
-
-* How to create a middleware module
-    * [How to access the body of an incoming request](https://github.com/lwsjs/local-web-server/wiki/How-to-access-the-body-of-an-incoming-request)
-* How to create a websocket module
-* How to create a server module
-
 ## Plugins
 
 * Middleware plugin list
@@ -43,3 +36,10 @@
 * [How to configure Cross-Origin Resource Sharing (CORS)](https://github.com/lwsjs/local-web-server/wiki/How-to-configure-Cross-Origin-Resource-Sharing-(CORS))
 * How to experiment with different cache settings
 * [How to use HTTP Conditional Requests](https://github.com/lwsjs/local-web-server/wiki/How-to-use-HTTP-Conditional-Requests)
+
+## Extending
+
+* How to create a middleware module
+    * [How to access the body of an incoming request](https://github.com/lwsjs/local-web-server/wiki/How-to-access-the-body-of-an-incoming-request)
+* How to create a websocket module
+* How to create a server module
