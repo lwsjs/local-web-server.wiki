@@ -8,7 +8,6 @@
     * [How to get the "green padlock" using a new self-signed certificate](https://github.com/lwsjs/local-web-server/wiki/How-to-get-the-%22green-padlock%22-with-a-new-self-signed-certificate)
 * [Configuration Management](https://github.com/lwsjs/local-web-server/wiki/Configuration-Management)
 * [Using middleware](https://github.com/lwsjs/local-web-server/wiki/Using-middleware)
-* How to filter verbose debugging output
 * [How to distribute with your project](https://github.com/lwsjs/local-web-server/wiki/how-to-distribute-local-web-server-with-your-project)
 * [How to use local-web-server programmatically](https://github.com/lwsjs/local-web-server/wiki/API-reference)
 * How does local-web-server work?
@@ -16,10 +15,10 @@
 
 ## Extending
 
-* How to create a middleware package
+* How to create a middleware module
     * [How to access the body of an incoming request](https://github.com/lwsjs/local-web-server/wiki/How-to-access-the-body-of-an-incoming-request)
-* How to create a view package
-* How to create a server package
+* How to create a websocket module
+* How to create a server module
 
 ## Plugins
 
