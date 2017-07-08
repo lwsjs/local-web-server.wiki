@@ -4,7 +4,7 @@ Each incoming request passes through your server's middleware stack. You may spe
 
 | Name               | Description |
 | ------------------ | ---- |
-| ↓ BodyParser       | Parses the request body, making `ctx.request.body` available to downstream middleware.|
+| ↓ [BodyParser](https://github.com/lwsjs/body-parser)       | Parses the request body, making `ctx.request.body` available to downstream middleware.|
 | ↓ RequestMonitor   | Feeds traffic information to the `--verbose` output.|
 | ↓ Log              | Outputs an access log or stats view to the console.|
 | ↓ Cors             | Support for adding Cross-Origin Resource Sharing (CORS) headers |
