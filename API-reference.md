@@ -1,6 +1,14 @@
 <a name="module_local-web-server"></a>
 
 ## local-web-server
+**Example**  
+```js
+const localWebServer = new LocalWebServer()
+const server = localWebServer.create({
+  port: port,
+  directory: 'src'
+})
+```
 
 * [local-web-server](#module_local-web-server)
     * [LocalWebServer](#exp_module_local-web-server--LocalWebServer) ⏏
