@@ -18,7 +18,7 @@ The quickest method is to use the `https` flag, this will use the private key an
   $ cd example-project
   ```
 
-3. Launch the secure webserver. By default it hosts your project as a static site.
+3. Launch the secure webserver.
 
   ```
   $ ws --https
