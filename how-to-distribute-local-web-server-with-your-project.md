@@ -1,25 +1,42 @@
-The standard convention with client-server applications is to add an `npm start` command to launch the server component.
+The standard convention with server applications is to add an `npm start` command to launch the server.
 
-1\. Install the server as a dev dependency
+1. Install the server as a dev dependency
 
-```sh
-$ npm install local-web-server --save-dev
-```
+    ```sh
+    $ npm install local-web-server --save-dev
+    ```
 
-2\. Add a `start` command to your `package.json`:
+1. Include the preferred config with your project, for example
 
-```json
-{
-  "scripts": {
-    "start": "ws"
-  }
-}
-```
+    ```js
+    // lws.config.js
 
-3\. Document how to build and launch your site
+    module.exports = {
+      port: 8050,
+      rewrite: [
+        {
+          from: '/api/*',
+          to: 'http://api-server:8080/api/$1',
+        }
+      ],
+      directory: 'src'
+    }
+    ```
 
-```sh
-$ npm install
-$ npm start
-Serving at http://mbp.local:8000, http://127.0.0.1:8000, http://192.168.0.100:8000
-```
+1. Add a `start` command to your `package.json`:
+
+    ```json
+    {
+      "scripts": {
+        "start": "ws"
+      }
+    }
+    ```
+
+1. Document how to build and launch your site
+
+    ```sh
+    $ npm install
+    $ npm start
+    Serving at http://mbp.local:8000, http://127.0.0.1:8000, http://192.168.0.100:8000
+    ```
