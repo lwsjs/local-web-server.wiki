@@ -41,26 +41,33 @@ You may browse any file in the current folder, e.g. http://127.0.0.1:8000/README
 
 ## Middleware order
 
+Middleware order is significant. An incoming request is processed by each middleware in turn, in the order they were supplied to `--stack`. Therefore, if you are using a middleware which processes the body of a request then it must be placed downstream of the middleware which parses the body of a request (typically `lws-body-parser`). If you are experiencing unexpected issues with your stack, double-check middleware is supplied in the correct order.
+
 ## Middleware options
 
-Each middleware module may define command-line options - these will be shown on the usage guide. For example `ws --stack lws-static --help` would show 
+Each middleware module may define command-line options. For example, the `lws-static` module defines several command-line options - you can view them with this command:
+
+```
+$ ws --stack lws-static --help`
+```
+
+Within the output you will find details of the options:
 
 ![usage](https://image.ibb.co/n9WLXv/Screen_Shot_2017_07_08_at_17_11_49.png)
 
 ### Using config
 
-Add your preferred stack to the config file.
+Your preferred stack can be written to the config file like this.
 
 ```js
-// lws.config.js
-
 module.exports = {
   stack: [ 'spa', 'static', 'index' ]
 }
 ```
 
+### View built-in middleware list
 
-View built-in middleware list
+If you need reminding of the built-in middleware modules names (in order to pass one or more of them to `--stack`), you can print them with this command.
 
 ```
 $ ws middleware-list
