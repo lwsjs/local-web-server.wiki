@@ -1,6 +1,6 @@
-Each incoming request passes through your server's middleware stack. You may specify your own personal stack (via `--stack`) or work with the built-in default.
+Each incoming request passes through the middleware stack configured for your server. If the built-in stack does not meet your needs you can specify your own using `--stack`.
 
-## Built-in Middleware
+## Built-in middleware stack
 
 | Name               | Description |
 | ------------------ | ---- |
@@ -19,7 +19,9 @@ Each incoming request passes through your server's middleware stack. You may spe
 | ↓ [Static](https://github.com/lwsjs/static) | Serves static files.|
 | ↓ [Index](https://github.com/lwsjs/index) | Serves directory listings.|
 
-Local-web-server uses [Koa](https://github.com/koajs/koa/) for its middleware stack. See [here](https://github.com/koajs/koa/blob/master/docs/guide.md) for a guide explaining how Koa middleware works and why stack order is significant. See [here](https://github.com/koajs/koa/blob/master/docs/api/context.md) for the `ctx` object documentation.
+## How it works
+
+Local-web-server uses [Koa](https://github.com/koajs/koa/) for its middleware stack. See [here](https://github.com/koajs/koa/blob/master/docs/guide.md) for a guide explaining how Koa middleware works, why middleware order is significant etc. See [here](https://github.com/koajs/koa/blob/master/docs/api/context.md) for the `ctx` object documentation.
 
 ## Using a personalised stack
 
@@ -37,7 +39,23 @@ $ ws --stack static
 Serving at http://mbp.local:8000, http://127.0.0.1:8000, http://192.168.0.100:8000
 ```
 
-You may browse any file in the current folder, e.g. http://127.0.0.1:8000/README.md.
+You may now browse any file in the current folder, e.g. http://127.0.0.1:8000/README.md.
+
+### Third party middleware
+
+If you installed a third-party middleware module into your project you may include it using the same syntax.
+
+```
+$ ws --stack another-middleware
+Serving at http://mbp.local:8000, http://127.0.0.1:8000, http://192.168.0.100:8000
+```
+
+If your project includes the source for a middleware module you may include it by file name.
+
+```
+$ ws --stack ./lib/another-middleware.js
+Serving at http://mbp.local:8000, http://127.0.0.1:8000, http://192.168.0.100:8000
+```
 
 ## Middleware order
 
