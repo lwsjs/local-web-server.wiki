@@ -1,4 +1,4 @@
-By default, access to all files is allowed (including dot files). If you'd prefer certain routes were forbidden, use `--blacklist`:
+By default, access to all files is allowed (including dot files). If you prefer to forbid certain routes, pass [express-style](https://expressjs.com/en/guide/routing.html) route expressions to `--blacklist`:
 
 ```sh
 $ ws --blacklist '*.json' '*.php'
