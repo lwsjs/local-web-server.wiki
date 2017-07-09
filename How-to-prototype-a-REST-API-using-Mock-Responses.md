@@ -11,7 +11,6 @@ const users = [
 
 module.exports = MockBase => class MockUsers extends MockBase {
   mocks () {
-    /* response mocks for /users */
     return [
       {
         route: '/users',
@@ -34,7 +33,7 @@ module.exports = MockBase => class MockUsers extends MockBase {
           },
           {
             /* for POST requests, create a new user and return its location */
-            request: { method: 'POST' },
+            request: { method: 'POST', is: 'json' },
             response: function (ctx) {
               const newUser = ctx.request.body
               users.push(newUser)
@@ -80,7 +79,7 @@ module.exports = MockBase => class MockUsers extends MockBase {
 
           /* for PUT requests, update the record */
           {
-            request: { method: 'PUT', is: 'json', accepts: 'json' },
+            request: { method: 'PUT', is: 'json' },
             response: (ctx, id) => {
               const updatedUser = ctx.request.body
               const existingUserIndex = users.findIndex(user => user.id === Number(id))
