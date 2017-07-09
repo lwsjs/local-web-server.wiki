@@ -92,17 +92,7 @@ Each response object can optionally include a `request` property. The `request` 
 
 #### `accepts`
 
-In the mock example to follow, this request would receive a `404 Not Found` (as `accept` is not `json`):
-
-```
-$ curl http://127.0.0.1:8000/pizzas/1 --header 'accept: application/xml'
-```
-
-However, if we `accept` JSON will we receive a `200`:
-
-```
-$ curl http://127.0.0.1:8000/pizzas/1 --header 'accept: application/json'
-```
+With this mock example...
 
 ```js
 module.exports = MockBase => class MyMockModule extends MockBase {
@@ -114,7 +104,7 @@ module.exports = MockBase => class MyMockModule extends MockBase {
           {
             request: {
               method: 'GET',
-              is: 'json'
+              accepts: 'json'
             },
             response: {
               type: 'json',
@@ -128,19 +118,21 @@ module.exports = MockBase => class MyMockModule extends MockBase {
 }
 ```
 
+...this request would receive a `404 Not Found` (as `accept` is not `json`):
+
+```
+$ curl http://127.0.0.1:8000/pizzas/1 --header 'accept: application/xml'
+```
+
+However, if we `accept` JSON will we receive a `200`:
+
+```
+$ curl http://127.0.0.1:8000/pizzas/1 --header 'accept: application/json'
+```
+
 #### `is`
 
-In the example to follow, this request would receive a `404 Not Found` (as `content-type` is not `json`):
-
-```
-$ curl http://127.0.0.1:8000/pizzas/1 --header 'content-type: application/xml'
-```
-
-However, if we set `content-type` to JSON will we receive a `200`:
-
-```
-$ curl http://127.0.0.1:8000/pizzas/1 --header 'content-type: application/json'
-```
+With this example...
 
 ```js
 module.exports = MockBase => class MyMockModule extends MockBase {
@@ -164,6 +156,18 @@ module.exports = MockBase => class MyMockModule extends MockBase {
     ]
   }
 }
+```
+
+...this request would receive a `404 Not Found` (as `content-type` is not `json`):
+
+```
+$ curl http://127.0.0.1:8000/pizzas/1 --header 'content-type: application/xml'
+```
+
+However, if we set `content-type` to JSON will we receive a `200`:
+
+```
+$ curl http://127.0.0.1:8000/pizzas/1 --header 'content-type: application/json'
 ```
 
 ### `response` function 
