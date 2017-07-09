@@ -58,3 +58,57 @@ $ ws --stack mw-example.js --help
 ```
 
 <img src="https://preview.ibb.co/iftu9a/Screen_Shot_2017_07_09_at_21_03_46.png" width="470">
+
+We can use the `--message` value to customise our response body. 
+
+```js
+module.exports = MiddlewareBase => class Example extends MiddlewareBase {
+  optionDefinitions () {
+    return [
+      { name: 'message', type: String, description: 'A message to print.'}
+    ]
+  }
+  middleware (options) {
+    return (ctx, next) => {
+      ctx.response.body = options.message
+    }
+  }
+}
+```
+
+Now, we can configure our middleware to respond with a different message. 
+
+```
+$ ws --stack mw-example.js --message "🦆 🦆 🦆"
+Serving at http://mbp.local:8100, http://127.0.0.1:8100, http://192.168.0.100:8100
+```
+
+Test we receive the correct response.
+
+```
+$ curl http://127.0.0.1:8100
+🦆 🦆 🦆
+```
+
+## Description 
+
+Notice how in the `--help` output your middleware is described as *`<description required>`*. To set a description, define a `description` method which returns a string.
+
+```js
+module.exports = MiddlewareBase => class Example extends MiddlewareBase {
+  description () {
+    return 'Demonstrating how a response can be controlled by config or command line.'
+  }
+  optionDefinitions () {
+    return [
+      { name: 'message', type: String, description: 'A message to print.'}
+    ]
+  }
+  middleware (options) {
+    return (ctx, next) => {
+      ctx.response.body = options.message
+    }
+  }
+}
+```
+
