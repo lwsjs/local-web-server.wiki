@@ -1,6 +1,6 @@
 This example will serve your current project as a static web site.
 
-1. Install local-web-server
+1. Instal local-web-server to get the `ws` command.
 
   ```
   $ npm install -g local-web-server
