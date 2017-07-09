@@ -26,7 +26,6 @@
 * [How to blacklist certain routes](https://github.com/lwsjs/local-web-server/wiki/How-to-blacklist-certain-routes)
 * [How to customise mime types](https://github.com/lwsjs/local-web-server/wiki/How-to-customise-response-MIME-types)
 * [How to configure Cross-Origin Resource Sharing (CORS)](https://github.com/lwsjs/local-web-server/wiki/How-to-configure-Cross-Origin-Resource-Sharing-(CORS))
-* How to experiment with different cache settings
 * [How to use HTTP Conditional Requests](https://github.com/lwsjs/local-web-server/wiki/How-to-use-HTTP-Conditional-Requests)
 
 ## Extending
