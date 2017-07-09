@@ -10,7 +10,6 @@
 * [Using middleware](https://github.com/lwsjs/local-web-server/wiki/Using-middleware)
 * [How to distribute with your project](https://github.com/lwsjs/local-web-server/wiki/how-to-distribute-local-web-server-with-your-project)
 * [How to use local-web-server programmatically](https://github.com/lwsjs/local-web-server/wiki/API-reference)
-* How does local-web-server work?
 * [CLI usage options](https://github.com/lwsjs/local-web-server/wiki/CLI-usage)
 
 ## Tutorials
@@ -20,8 +19,7 @@
 * [How to create a mock response](https://github.com/lwsjs/local-web-server/wiki/How-to-create-a-mock-response)
     * [How to create an asynchronous mock response](https://github.com/lwsjs/local-web-server/wiki/How-to-create-an-asynchronous-mock-response)
     * [How to mock a RESTful API](https://github.com/lwsjs/local-web-server/wiki/How-to-prototype-a-REST-API-using-Mock-Responses)
-    * How to mock a SSE service
-    * How to mock a file upload service
+    * [How to mock a SSE service](https://github.com/lwsjs/local-web-server/wiki/How-to-mock-a-Server-Sent-Events-(SSE)-service)
 * [How to output an access log](https://github.com/lwsjs/local-web-server/wiki/How-to-output-an-access-log)
 * [How to visualise access logs with third-party tools](https://github.com/lwsjs/local-web-server/wiki/How-to-visualise-access-logs-with-third-party-tools)
 * [How to rewrite URLs to local or remote destinations](https://github.com/lwsjs/local-web-server/wiki/How-to-rewrite-URLs-to-local-or-remote-destinations)
