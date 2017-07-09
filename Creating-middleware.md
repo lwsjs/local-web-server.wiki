@@ -128,3 +128,7 @@ module.exports = MiddlewareBase => class Example extends MiddlewareBase {
   }
 }
 ```
+
+## Share
+
+That's it! Reuse your middleware between projects, publish it on npm and share with the world.
