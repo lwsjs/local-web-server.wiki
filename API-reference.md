@@ -26,7 +26,7 @@ const server = localWebServer.listen({
 <a name="module_local-web-server--LocalWebServer+listen"></a>
 
 #### localWebServer.listen([options]) ⇒ <code>Server</code>
-Create a listening HTTP/HTTPS server.
+Returns a listening HTTP/HTTPS server.
 
 **Kind**: instance method of [<code>LocalWebServer</code>](#exp_module_local-web-server--LocalWebServer)  
 
@@ -47,5 +47,5 @@ Create a listening HTTP/HTTPS server.
 | [options.stack] | <code>Array.&lt;string&gt;</code> \| <code>Array.&lt;Middlewares&gt;</code> | Array of feature classes, or filenames of modules exporting a feature class. |
 | [options.server] | <code>string</code> \| <code>ServerFactory</code> | Custom server factory, e.g. lws-http2. |
 | [options.websocket] | <code>string</code> \| <code>Websocket</code> | Path to a websocket module |
-| [options.moduleDir] | <code>Array.&lt;string&gt;</code> | One or more directories to search for feature modules. |
+| [options.moduleDir] | <code>Array.&lt;string&gt;</code> | One or more directories to search for modules. |
 
