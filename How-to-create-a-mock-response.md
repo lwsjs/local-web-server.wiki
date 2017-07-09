@@ -90,13 +90,15 @@ module.exports = MockBase => class MyMockModule extends MockBase {
 
 Each response object can optionally include a `request` property. The `request` property limits which type of request should receive this mock response. The value should be an object with three possible properties: `method`, `is` and `accepts` (all correlating to properties of the same name on the [Koa Response object](https://github.com/koajs/koa/blob/master/docs/api/request.md)).
 
-In the mock example to follow, this request would receive a `404 Not Found` (as the `content-type` is not `json`):
+#### `accepts`
+
+In the mock example to follow, this request would receive a `404 Not Found` (as `accept` is not `json`):
 
 ```
-$ curl http://127.0.0.1:8000/pizzas/1 --header 'content-type: application/xml'
+$ curl http://127.0.0.1:8000/pizzas/1 --header 'accept: application/xml'
 ```
 
-However, if our request `content-type` is JSON will we receive a `200`:
+However, if we `accept` JSON will we receive a `200`:
 
 ```
 $ curl http://127.0.0.1:8000/pizzas/1 --header 'accept: application/json'
@@ -126,6 +128,44 @@ module.exports = MockBase => class MyMockModule extends MockBase {
 }
 ```
 
+#### `is`
+
+In the example to follow, this request would receive a `404 Not Found` (as `content-type` is not `json`):
+
+```
+$ curl http://127.0.0.1:8000/pizzas/1 --header 'content-type: application/xml'
+```
+
+However, if we set `content-type` to JSON will we receive a `200`:
+
+```
+$ curl http://127.0.0.1:8000/pizzas/1 --header 'content-type: application/json'
+```
+
+```js
+module.exports = MockBase => class MyMockModule extends MockBase {
+  mocks (options) {
+    return [
+      {
+        route: '/pizzas/:id',
+        responses: [
+          {
+            request: {
+              method: 'PUT',
+              is: 'json'
+            },
+            response: {
+              type: 'json',
+              body: '{ "status": "updated" }'
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
+```
+
 ### `response` function 
 
 If you need to craft a more complex response and know what you're doing with the [Koa ctx object](https://github.com/koajs/koa/blob/master/docs/api/context.md), you can define `response` as a function and handle setting the `ctx` values yourself. Note that the `response` function also receives any route parameter values. Therefore, if the `route` is `/pizzas/:id` and you received a request for `/pizzas/5` then `id` will equal `5`.
@@ -140,7 +180,7 @@ module.exports = MockBase => class MyMockModule extends MockBase {
           {
             request: {
               method: 'GET',
-              accepts: 'json'
+              is: 'json'
             },
             response: function (ctx, id) {
               ctx.json = 'json'
