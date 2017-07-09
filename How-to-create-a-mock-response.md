@@ -139,3 +139,14 @@ module.exports = MockBase => class MyMockModule extends MockBase {
   }
 }
 ```
+
+Finally, if you want to send any debug information to the `--verbose` output, you can do so by emitting the `verbose` event anywhere within the `mocks` method. 
+
+```js
+module.exports = MockBase => class MyMockModule extends MockBase {
+  mocks (options) {
+    this.emit('verbose', 'mock.MyMockModule', 'some debug information')
+    return []
+  }
+}
+```
