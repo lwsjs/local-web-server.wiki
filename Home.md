@@ -32,8 +32,7 @@
 
 * [How to create a middleware module](https://github.com/lwsjs/local-web-server/wiki/Creating-middleware)
     * [How to access the body of an incoming request](https://github.com/lwsjs/local-web-server/wiki/How-to-access-the-body-of-an-incoming-request)
-* How to create a websocket module
-* How to create a server module
+* [How to create a websocket module](https://github.com/lwsjs/local-web-server/wiki/How-to-create-a-websocket-module)
 
 ## Plugins
 
