@@ -114,7 +114,7 @@ module.exports = MockBase => class MyMockModule extends MockBase {
 }
 ```
 
-If you need to craft a more complex response and know what you're doing with the [Koa ctx object](https://github.com/koajs/koa/blob/master/docs/api/context.md), you can define `response` as a function and set the `ctx` yourself. 
+If you need to craft a more complex response and know what you're doing with the [Koa ctx object](https://github.com/koajs/koa/blob/master/docs/api/context.md), you can define `response` as a function and handle setting the `ctx` values yourself. Note that the `response` function also receives any route parameter values. Therefore, if the `route` is `/pizzas/:id` and you received a request for `/pizzas/5` then `id` will equal `5`.
 
 ```js
 module.exports = MockBase => class MyMockModule extends MockBase {
@@ -128,9 +128,9 @@ module.exports = MockBase => class MyMockModule extends MockBase {
               method: 'GET',
               accepts: 'json'
             },
-            response: function (ctx) {
+            response: function (ctx, id) {
               ctx.json = 'json'
-              ctx.body = '{ "name": "Margerita" }'
+              ctx.body = `{ "name": "Margerita", "id": ${id} }`
             }
           }
         ]
