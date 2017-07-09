@@ -1,1 +1,3 @@
-...
+If you need to access the request body in middleware, include the module `lws-body-parser` from the [default stack](https://github.com/lwsjs/local-web-server/wiki/Using-middleware#built-in-middleware-stack) somewhere high up your personal stack. 
+
+Now, if an incoming request contains a body it will be present at `ctx.request.body` or `ctx.request.rawBody`. See [koa-bodyparser](https://github.com/koajs/bodyparser) for more information.
