@@ -5,23 +5,27 @@
 ```js
 const LocalWebServer = require('local-web-server')
 const localWebServer = new LocalWebServer()
-const server = localWebServer.create({
-  port: port,
-  directory: 'src'
+const server = localWebServer.listen({
+  port: 8050,
+  https: true,
+  directory: 'src',
+  spa: 'index.html',
+  websocket: 'src/websocket-server.js'
 })
+// secure, SPA server with listening websocket now ready on port 8050
 ```
 
 * [local-web-server](#module_local-web-server)
     * [LocalWebServer](#exp_module_local-web-server--LocalWebServer) ⏏
-        * [.create([options])](#module_local-web-server--LocalWebServer+create) ⇒ <code>Server</code>
+        * [.listen([options])](#module_local-web-server--LocalWebServer+listen) ⇒ <code>Server</code>
 
 <a name="exp_module_local-web-server--LocalWebServer"></a>
 
 ### LocalWebServer ⏏
 **Kind**: Exported class  
-<a name="module_local-web-server--LocalWebServer+create"></a>
+<a name="module_local-web-server--LocalWebServer+listen"></a>
 
-#### localWebServer.create([options]) ⇒ <code>Server</code>
+#### localWebServer.listen([options]) ⇒ <code>Server</code>
 Create a listening HTTP/HTTPS server.
 
 **Kind**: instance method of [<code>LocalWebServer</code>](#exp_module_local-web-server--LocalWebServer)  
