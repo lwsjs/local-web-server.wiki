@@ -1,4 +1,4 @@
-This example will serve your current project as a static web site.
+While we wait for the Nodejs core to include HTTP2 support you can experiment with the protocol using the lws-http2 server module.
 
 1. Navigate into to your project
 
