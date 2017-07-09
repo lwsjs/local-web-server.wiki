@@ -13,12 +13,6 @@
 * How does local-web-server work?
 * [CLI usage options](https://github.com/lwsjs/local-web-server/wiki/CLI-usage)
 
-## Plugins
-
-* Middleware plugin list
-* Server plugin list
-* Mocks list
-
 ## Tutorials
 
 * [How to serve a Single Page Application](https://github.com/lwsjs/local-web-server/wiki/How-to-serve-a-Single-Page-Application-(SPA))
@@ -43,3 +37,9 @@
     * [How to access the body of an incoming request](https://github.com/lwsjs/local-web-server/wiki/How-to-access-the-body-of-an-incoming-request)
 * How to create a websocket module
 * How to create a server module
+
+## Plugins
+
+* Middleware plugin list
+* Server plugin list
+* Mocks list
