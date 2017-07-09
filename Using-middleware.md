@@ -1,13 +1,15 @@
-Each incoming request passes through the middleware stack configured for your server. If the built-in stack does not meet your needs you can specify your own using `--stack`.
+Each incoming request passes through the middleware stack configured for your server. If the built-in stack (described in the table below) does not meet your needs you can supply your own using `--stack`.
 
 ## Built-in middleware stack
+
+If you do *not* set the `--stack` options the following default stack will be used. It is intended to cover the majority of typical development needs.
 
 | Name               | Description |
 | ------------------ | ---- |
 | ↓ [Body Parser](https://github.com/lwsjs/body-parser) | Parses the request body, making `ctx.request.body` available to downstream middleware.|
 | ↓ [Request Monitor](https://github.com/lwsjs/request-monitor) | Feeds traffic information to the `--verbose` output.|
 | ↓ [Log](https://github.com/lwsjs/log) | Outputs an access log or stats view to the console.|
-| ↓ [Cors](https://github.com/lwsjs/cors) | Support for adding Cross-Origin Resource Sharing (CORS) headers |
+| ↓ [Cors](https://github.com/lwsjs/cors) | Support for setting Cross-Origin Resource Sharing (CORS) headers |
 | ↓ [Json](https://github.com/lwsjs/json) | Pretty-prints JSON responses. |
 | ↓ [Rewrite](https://github.com/lwsjs/rewrite) | URL Rewriting. Use to re-route requests to local or remote destinations.|
 | ↓ [Blacklist](https://github.com/lwsjs/blacklist) | Forbid access to sensitive or private resources|
@@ -46,6 +48,7 @@ You may now browse any file in the current folder, e.g. http://127.0.0.1:8000/RE
 If you installed a third-party middleware module into your project you may include it using the same syntax.
 
 ```
+$ npm install another-middleware --save-dev
 $ ws --stack another-middleware
 Serving at http://mbp.local:8000, http://127.0.0.1:8000, http://192.168.0.100:8000
 ```
@@ -59,17 +62,17 @@ Serving at http://mbp.local:8000, http://127.0.0.1:8000, http://192.168.0.100:80
 
 ## Middleware order
 
-Middleware order is significant. An incoming request is processed by each middleware in turn, in the order they were supplied to `--stack`. Therefore, if you are using a middleware which processes the body of a request then it must be placed downstream of the middleware which parses the body of a request (typically `lws-body-parser`). If you are experiencing unexpected issues with your stack, double-check middleware is supplied in the correct order.
+Middleware order is significant. An incoming request is processed by each middleware in turn, in the order they were supplied to `--stack`. For example, if you are using a middleware which processes the body of a request then it must be placed downstream of the middleware which parses the body of a request (typically `lws-body-parser`). If you are experiencing unexpected issues with your stack, double-check middleware is supplied in the correct order.
 
 ## Middleware options
 
 Each middleware module may define command-line options. For example, the `lws-static` module defines several command-line options - you can view them with this command:
 
 ```
-$ ws --stack lws-static --help`
+$ ws --stack lws-static --help
 ```
 
-Within the output you will find details of the options:
+Within the output you will find details of the middleware options:
 
 ![usage](https://image.ibb.co/n9WLXv/Screen_Shot_2017_07_08_at_17_11_49.png)
 
