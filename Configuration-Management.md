@@ -1,6 +1,6 @@
 Config files are plain Javascript, giving you freedom to share and merge options however you like.
 
-The config file accepts all the same options as the `ws` command-line tool except written in "camel case". For example, the `--no-conditional-get` CLI option should be written `noConditionalGet` in the config file, `--cors.allow-methods` becomes `corsAllowMethods` etc.
+The config file accepts all options listed by `ws --help` except they should be written in "camel case". For example, the `--no-conditional-get` CLI option should be written `noConditionalGet` in the config file, `--cors.allow-methods` becomes `corsAllowMethods` etc.
 
 The config file (`lws.config.js` by default) should look something like this:
 
@@ -39,7 +39,7 @@ const options = Object.assign({}, sharedOptions, {
 module.exports = options
 ```
 
-To inspect the active config (merged from all sources), run:
+To inspect the active config (merged from all sources) at any point, run:
 ```sh
 $ ws --config
 ```
