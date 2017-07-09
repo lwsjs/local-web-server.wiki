@@ -112,3 +112,19 @@ module.exports = MiddlewareBase => class Example extends MiddlewareBase {
 }
 ```
 
+## Verbose events
+
+To send debug information to the `--verbose` output, you can emit a `verbose` event from any method within the module passing a key and value.
+
+Convention within middleware modules is to send a `middleware.*.config` key with the active config.
+
+```js
+module.exports = MiddlewareBase => class Example extends MiddlewareBase {
+  middleware (options) {
+    return (ctx, next) => {
+      this.emit('verbose', 'middleware.example.config', { message })
+      ctx.response.body = options.message
+    }
+  }
+}
+```
