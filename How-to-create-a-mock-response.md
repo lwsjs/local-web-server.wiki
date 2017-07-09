@@ -6,24 +6,27 @@ If you have `lws-mock-response` present in your stack (included by default) you 
 $ ws --mocks my-mocks-module.js
 ```
 
-Here is the minimum code required for a mock module, you can use this as a boilerplate template. Replace `MyMockModule` with a more useful name.
+This is the minimum code required for a mock module, you can use it as a boilerplate template. Replace `MyMockModule` with a more useful name. The `options` argument will contain the currently active `ws` config.
 
 ```js
 module.exports = MockBase => class MyMockModule extends MockBase {
-  mocks () {
+  mocks (options) {
+    return []
   }
 }
 ```
 
-The `mocks` method must return an object with two properties - `route` and `responses`. The route value can use any Express-style routing syntax, described [here](https://expressjs.com/en/guide/routing.html) in the "Route paths" and "Route parameters" sections.
+The `mocks` method must return one or more objects, each with two properties - `route` and `responses`. The route value can use any Express-style routing syntax, described [here](https://expressjs.com/en/guide/routing.html) in the "Route paths" and "Route parameters" sections.
 
 ```js
 module.exports = MockBase => class MyMockModule extends MockBase {
-  mocks () {
-    return {
-      route: '/pizzas/:id',
-      responses: []
-    }
+  mocks (options) {
+    return [
+      {
+        route: '/pizzas/:id',
+        responses: []
+      }
+    ]
   }
 }
 ```
@@ -34,17 +37,105 @@ This example will respond with `200` (the default statusCode) and the body `Marg
 
 ```js
 module.exports = MockBase => class MyMockModule extends MockBase {
-  mocks () {
-    return {
-      route: '/pizzas/:id',
-      responses: [
-        {
-          response: {
-            body: 'Margerita'
+  mocks (options) {
+    return [
+      {
+        route: '/pizzas/:id',
+        responses: [
+          {
+            response: {
+              body: 'Margerita'
+            }
           }
-        }
-      ]
-    }
+        ]
+      }
+    ]
+  }
+}
+```
+
+We can convert our response to return JSON.
+
+```js
+module.exports = MockBase => class MyMockModule extends MockBase {
+  mocks (options) {
+    return [
+      {
+        route: '/pizzas/:id',
+        responses: [
+          {
+            response: {
+              type: 'json',
+              body: '{ "name": "Margerita" }'
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
+```
+
+Each response object can optionally include a `request` property. The `request` property limits which type of request should receive this mock response. The value should be an object with either of the two properties `method` or `accepts`.
+
+In the following example, this request would receive a `404 Not Found`:
+
+```
+$ curl http://127.0.0.1:8000/pizzas/1 --header 'accept: application/xml'
+```
+
+However, if our request accepts JSON will we receive a `200`:
+
+```
+$ curl http://127.0.0.1:8000/pizzas/1 --header 'accept: application/json'
+```
+
+```js
+module.exports = MockBase => class MyMockModule extends MockBase {
+  mocks (options) {
+    return [
+      {
+        route: '/pizzas/:id',
+        responses: [
+          {
+            request: {
+              method: 'GET',
+              accepts: 'json'
+            },
+            response: {
+              type: 'json',
+              body: '{ "name": "Margerita" }'
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
+```
+
+If you need to craft a more complex response and know what you're doing with the [Koa ctx object](https://github.com/koajs/koa/blob/master/docs/api/context.md), you can define `response` as a function and set the `ctx` yourself. 
+
+```js
+module.exports = MockBase => class MyMockModule extends MockBase {
+  mocks (options) {
+    return [
+      {
+        route: '/pizzas/:id',
+        responses: [
+          {
+            request: {
+              method: 'GET',
+              accepts: 'json'
+            },
+            response: function (ctx) {
+              ctx.json = 'json'
+              ctx.body = '{ "name": "Margerita" }'
+            }
+          }
+        ]
+      }
+    ]
   }
 }
 ```
