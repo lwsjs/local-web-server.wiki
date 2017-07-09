@@ -50,6 +50,26 @@ Now, launch `ws` with your WebSocket server and navigate to one of the listed UR
 $ ws --websocket ws-example.js
 Serving at http://mbp.local:8000, http://127.0.0.1:8000, http://192.168.0.100:8000
 ```
+## Websocket server options
+
+You can set the options the [`Websocket.Server`](https://github.com/websockets/ws/blob/master/doc/ws.md#new-websocketserveroptions-callback) is created with by returning a plain object from the `wsOptions` method. 
+
+In this example, the WebSocket will only accept connections from requests to `/socket`.
+
+```js
+module.exports = SocketBase => class Socket extends SocketBase {
+  wsOptions () {
+    return { path: '/socket' }
+  }
+  websocket (wss) {
+    wss.on('connection', (ws, req) => {
+      ws.on('message', data => {
+        ws.send(`message received: ${data.toString()}`)
+      })
+    })
+  }
+}
+```
 
 ## Verbose events
 
