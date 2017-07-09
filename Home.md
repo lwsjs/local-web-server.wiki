@@ -20,7 +20,6 @@
 * [How to create a mock response](https://github.com/lwsjs/local-web-server/wiki/How-to-create-a-mock-response)
     * [How to mock a RESTful API](https://github.com/lwsjs/local-web-server/wiki/How-to-prototype-a-REST-API-using-Mock-Responses)
     * How to mock a SSE service
-    * How to mock a WebSocket service
     * How to mock a file upload service
 * [How to output an access log](https://github.com/lwsjs/local-web-server/wiki/How-to-output-an-access-log)
 * [How to visualise access logs with third-party tools](https://github.com/lwsjs/local-web-server/wiki/How-to-visualise-access-logs-with-third-party-tools)
