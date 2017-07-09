@@ -1,4 +1,4 @@
-Some modern techs (HTTP2, ServiceWorker, `MediaDevices.getUserMedia()` etc.) *must* be served from a secure origin (HTTPS). To launch an HTTPS server, you must supply either: 
+Some modern techs (HTTP2, ServiceWorker, `MediaDevices.getUserMedia()` etc.) *must* be served from a secure origin (HTTPS). To launch an HTTPS server you must supply one of the following: 
 
 * the `--https` flag
 * `--key` and `--cert` files
@@ -6,7 +6,7 @@ Some modern techs (HTTP2, ServiceWorker, `MediaDevices.getUserMedia()` etc.) *mu
 
 The quickest method is to use the `https` flag, this will use the private key and certificate chain supplied with local-web-server. This example will serve your current project as a secure, static web site.
 
-1. Install local-web-server
+1. Install local-web-server to get the `ws` command
 
   ```
   $ npm install -g local-web-server
@@ -27,4 +27,4 @@ The quickest method is to use the `https` flag, this will use the private key an
 
 4. Navigating to one of the listed URLs will render a directory listing or your `index.html`, if that file exists.
 
-Next, read the guide on how to get the "green lock". 
+Next, read the guides on [how to get the "green padlock"](https://github.com/lwsjs/local-web-server/wiki). 
