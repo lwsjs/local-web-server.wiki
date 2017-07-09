@@ -36,6 +36,4 @@
 
 ## Plugins
 
-* Middleware plugin list
-* Server plugin list
-* Mocks list
+* [Plugin list](https://github.com/lwsjs/local-web-server/wiki/Plugin-list)
