@@ -27,6 +27,7 @@
 * [How to customise mime types](https://github.com/lwsjs/local-web-server/wiki/How-to-customise-response-MIME-types)
 * [How to configure Cross-Origin Resource Sharing (CORS)](https://github.com/lwsjs/local-web-server/wiki/How-to-configure-Cross-Origin-Resource-Sharing-(CORS))
 * [How to use HTTP Conditional Requests](https://github.com/lwsjs/local-web-server/wiki/How-to-use-HTTP-Conditional-Requests)
+* [How to password-protect a server using Basic Authentication](https://github.com/lwsjs/local-web-server/wiki/How-to-password-protect-a-server-using-Basic-Authentication)
 
 ## Extending
 
