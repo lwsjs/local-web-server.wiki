@@ -210,3 +210,9 @@ module.exports = MockBase => class MyMockModule extends MockBase {
   }
 }
 ```
+
+## See also
+
+* [How to create an asynchronous mock response](https://github.com/lwsjs/local-web-server/wiki/How-to-create-an-asynchronous-mock-response)
+* [How to mock a RESTful API](https://github.com/lwsjs/local-web-server/wiki/How-to-prototype-a-REST-API-using-Mock-Responses)
+* [How to mock a Server-Sent Events service](https://github.com/lwsjs/local-web-server/wiki/How-to-mock-a-
