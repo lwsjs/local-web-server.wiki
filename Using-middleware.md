@@ -6,6 +6,7 @@ If you do *not* set the `--stack` options the following default stack will be us
 
 | Name               | Description |
 | ------------------ | ---- |
+| ↓ [Basic Auth](https://github.com/lwsjs/basic-auth) | Password-protect a server using Basic Authentication |
 | ↓ [Body Parser](https://github.com/lwsjs/body-parser) | Parses the request body, making `ctx.request.body` available to downstream middleware.|
 | ↓ [Request Monitor](https://github.com/lwsjs/request-monitor) | Feeds traffic information to the `--verbose` output.|
 | ↓ [Log](https://github.com/lwsjs/log) | Outputs an access log or stats view to the console.|
