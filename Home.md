@@ -8,6 +8,7 @@
     * [How to get the "green padlock" using a new self-signed certificate](https://github.com/lwsjs/local-web-server/wiki/How-to-get-the-%22green-padlock%22-with-a-new-self-signed-certificate)
 * [Configuration Management](https://github.com/lwsjs/local-web-server/wiki/Configuration-Management)
 * [Using middleware](https://github.com/lwsjs/local-web-server/wiki/Using-middleware)
+* [Verbose output](https://github.com/lwsjs/local-web-server/wiki/Verbose-output)
 * [How to distribute with your project](https://github.com/lwsjs/local-web-server/wiki/how-to-distribute-local-web-server-with-your-project)
 * [How to use local-web-server programmatically](https://github.com/lwsjs/local-web-server/wiki/API-reference)
 * [CLI usage options](https://github.com/lwsjs/local-web-server/wiki/CLI-usage)
