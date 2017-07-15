@@ -8,13 +8,21 @@ this.emit('verbose', key, value)
 
 ## Verbose stream filtering
 
-You may hand-pick the keys to display in the verbose stream using `--verbose.include` and `--verbose.exclude`. Each option implies `--verbose` and accepts one or more regular expressions. This command outputs only information regarding the `rewrite` middleware. 
+You may hand-pick the keys to display in the verbose stream using `--verbose.include` and `--verbose.exclude`. Each option implies `--verbose` and accepts one or more regular expressions.
+
+This command outputs only information regarding the `rewrite` middleware. 
 
 ```
 $ ws --verbose.include rewrite
 ```
 
-This command prints everything except the socket and middleware information. 
+Include only `request` and `response` info. 
+
+```
+ws --verbose.include request response
+```
+
+Print everything except socket and middleware information.
 
 ```
 $ ws --verbose.exclude socket middleware
