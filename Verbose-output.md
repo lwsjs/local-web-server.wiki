@@ -22,7 +22,7 @@ Include only `request` and `response` info.
 ws --verbose.include request response
 ```
 
-Print everything except socket and middleware information.
+Print everything except `socket` and `middleware` information.
 
 ```
 $ ws --verbose.exclude socket middleware
