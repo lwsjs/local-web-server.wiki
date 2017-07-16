@@ -1,5 +1,3 @@
-## URL rewriting
-
 Your application requested `/css/style.css` but it's stored at `/build/css/style.css`. To avoid a 404 you need a rewrite rule:
 
 ```sh
@@ -39,7 +37,7 @@ See [path-to-regexp](https://github.com/pillarjs/path-to-regexp#parameters) for 
 Config example
 
 ```js
-{
+module.exports = {
   rewrite: [
     { from: "/css/*", "to": "/build/styles/$1" },
     { from: "/npm/*", "to": "http://registry.npmjs.org/$1" },
