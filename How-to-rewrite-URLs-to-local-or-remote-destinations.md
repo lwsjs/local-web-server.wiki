@@ -1,22 +1,28 @@
-Your application requested `/css/style.css` but it's stored at `/build/css/style.css`. To avoid a 404 you need a rewrite rule:
+## Local targets
 
-```sh
-$ ws --rewrite '/css/style.css -> /build/css/style.css'
+Your application requested `/css/style.css` but you'd like to serve `/css/new-theme.css`. The syntax is:
+
+```
+$ ws --rewrite '<source route> -> <destination route>'
 ```
 
-Or, more generally (matching any stylesheet under `/css`):
+Routes are specified using [Express routing syntax](https://expressjs.com/en/guide/routing.html). For example.
+
+```sh
+$ ws --rewrite '/css/style.css -> /css/new-theme.css'
+```
+
+Re-route any stylesheet under `/css/` to `/build/css/`.
 
 ```sh
 $ ws --rewrite '/css/:stylesheet -> /build/css/:stylesheet'
 ```
 
-With a deep CSS directory structure it may be easier to mount the entire contents of `/build/css` to the `/css` path:
+Re-route the entire directory structure under `/css/` to `/build/css/` (this rewrites `/css/a` as `/build/css/a`, `/css/a/b/c` as `/build/css/a/b/c` etc.)
 
 ```sh
 $ ws --rewrite '/css/* -> /build/css/$1'
 ```
-
-this rewrites `/css/a` as `/build/css/a`, `/css/a/b/c` as `/build/css/a/b/c` etc.
 
 ### Proxied requests
 
@@ -32,9 +38,9 @@ Map local requests for repo data to the Github API:
 $ ws --rewrite '/:user/repos/:name -> https://api.github.com/repos/:user/:name'
 ```
 
-See [path-to-regexp](https://github.com/pillarjs/path-to-regexp#parameters) for the `from` route syntax.
+## Config
 
-Config example
+Rewrite rules are stored in config as an array of `{ from: string, to: string }` objects.
 
 ```js
 module.exports = {
