@@ -54,7 +54,7 @@ Returns a listening HTTP/HTTPS server.
 <a name="module_local-web-server--LocalWebServer+event_verbose"></a>
 
 #### "verbose" (key, value)
-Highly-verbose debugging information event stream.
+Highly-verbose debug information event stream.
 
 **Kind**: event emitted by [<code>LocalWebServer</code>](#exp_module_local-web-server--LocalWebServer)  
 
