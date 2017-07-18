@@ -1,6 +1,7 @@
 <a name="module_local-web-server"></a>
 
 ## local-web-server
+**Emits**: [<code>verbose</code>](#module_local-web-server--LocalWebServer+event_verbose)  
 **Example**  
 ```js
 const LocalWebServer = require('local-web-server')
@@ -18,6 +19,7 @@ const server = localWebServer.listen({
 * [local-web-server](#module_local-web-server)
     * [LocalWebServer](#exp_module_local-web-server--LocalWebServer) ⏏
         * [.listen([options])](#module_local-web-server--LocalWebServer+listen) ⇒ <code>Server</code>
+        * ["verbose" (key, value)](#module_local-web-server--LocalWebServer+event_verbose)
 
 <a name="exp_module_local-web-server--LocalWebServer"></a>
 
@@ -48,4 +50,16 @@ Returns a listening HTTP/HTTPS server.
 | [options.server] | <code>string</code> \| <code>ServerFactory</code> | Custom server factory, e.g. lws-http2. |
 | [options.websocket] | <code>string</code> \| <code>Websocket</code> | Path to a websocket module |
 | [options.moduleDir] | <code>Array.&lt;string&gt;</code> | One or more directories to search for modules. |
+
+<a name="module_local-web-server--LocalWebServer+event_verbose"></a>
+
+#### "verbose" (key, value)
+Highly-verbose debugging information event stream.
+
+**Kind**: event emitted by [<code>LocalWebServer</code>](#exp_module_local-web-server--LocalWebServer)  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| key | <code>string</code> | An identifying string, e.g. `server.socket.data`. |
+| value | <code>\*</code> | The value, e.g. `{ socketId: 1, bytesRead: '3 Kb' }`. |
 
