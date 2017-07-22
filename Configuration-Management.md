@@ -13,7 +13,7 @@ module.exports = {
     }
   ],
   directory: 'src',
-  logFormat: 'none'
+  logFormat: 'stats'
 }
 ```
 
