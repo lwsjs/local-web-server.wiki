@@ -20,3 +20,5 @@ This example will serve your current project as a static web site.
   ```
 
 4. Navigating to one of the listed URLs will render a directory listing or your `index.html`, if that file exists.
+
+    *Tip: iTerm users can cmd+click a server URL to open it in the default browser*
