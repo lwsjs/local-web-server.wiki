@@ -43,9 +43,9 @@ Tested on Chrome on macOS. Feel free to add instructions to this page for Window
 
     `$ openssl req -new -nodes -sha256 -key private-key.pem -out lws-csr.pem -config openssl.cnf`
 
-1. Sign the certificate yourself (rather than via a known Certificate Authority)
+1. Sign the certificate yourself (rather than via a known Certificate Authority).
 
-    `$ openssl x509 -req -sha256 -in lws-csr.pem -signkey private-key.pem -out lws-cert.pem -extfile openssl.cnf -extensions v3_req`
+    `$ openssl x509 -req -sha256 -days 3650 -in lws-csr.pem -signkey private-key.pem -out lws-cert.pem -extfile openssl.cnf -extensions v3_req`
 
 ### Trust the certificate (macOS)
 
