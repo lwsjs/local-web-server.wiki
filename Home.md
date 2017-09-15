@@ -1,4 +1,4 @@
-*This documentation is a work in progress.* Feel free to edit this wiki. 
+Feel free to edit this wiki. 
 
 ## The Basics
 
