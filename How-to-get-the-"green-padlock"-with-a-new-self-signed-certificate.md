@@ -58,7 +58,7 @@ You must add the new certificate to your machine's trusted certificate store. On
 ### Launch the secure server
 
 ```
-$ lws --key private-key.pem --cert lws-cert.pem
+$ ws --key private-key.pem --cert lws-cert.pem
 Serving at https://mbp.local:8000, https://127.0.0.1:8000, https://192.168.0.100:8000
 ```
 
