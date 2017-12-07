@@ -27,4 +27,4 @@ The quickest method is to use the `--https` flag, this will use the private key 
 
 4. Navigating to one of the listed URLs will render a directory listing or your `index.html`, if that file exists.
 
-Next, read [how to get the "green padlock"](https://github.com/lwsjs/local-web-server/wiki).
+Next, read [how to get the "green padlock" using the built-in certificate](https://github.com/lwsjs/local-web-server/wiki/How-to-get-the-%22green-padlock%22-using-the-built-in-certificate).
