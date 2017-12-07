@@ -4,9 +4,9 @@ Tested on Chrome on macOS. Feel free to add instructions to this page for Window
 
 Possible locations:
 
-* local-web-server installed globally
+* local-web-server is installed globally
     * `/usr/local/lib/node_modules/local-web-server/node_modules/lws/ssl/lws-cert.pem`
-* local-web-server installed locally
+* local-web-server is installed locally
     * `./node_modules/lws/ssl/lws-cert.pem`
 
 ### Trust the certificate (macOS)
