@@ -39,3 +39,4 @@ This example will serve your current project as a static web site.
   Serving at http://mbp.local:8000, http://127.0.0.1:8000, http://192.168.0.100:8000
   ```
 
+3. [Serve a Single Page Application](https://github.com/lwsjs/local-web-server/wiki/How-to-serve-a-Single-Page-Application-(SPA))
