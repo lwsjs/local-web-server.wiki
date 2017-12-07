@@ -1,10 +1,10 @@
 Some modern techs (HTTP2, ServiceWorker, `MediaDevices.getUserMedia()` etc.) *must* be served from a secure origin (HTTPS). To launch an HTTPS server you must supply one of the following: 
 
-* the `--https` flag
-* `--key` and `--cert` files
-* a `--pfx` file
+1. the `--https` flag
+2. `--key` and `--cert` files
+3. a `--pfx` file
 
-The quickest method is to use the `https` flag, this will use the private key and certificate chain supplied with local-web-server. This example will serve your current project as a secure, static web site.
+The quickest method is to use the `--https` flag, this will use the private key and certificate chain [built into local-web-server](https://github.com/lwsjs/lws/tree/master/ssl). This example will serve your current project as a secure, static web site.
 
 1. Install local-web-server to get the `ws` command
 
@@ -27,4 +27,4 @@ The quickest method is to use the `https` flag, this will use the private key an
 
 4. Navigating to one of the listed URLs will render a directory listing or your `index.html`, if that file exists.
 
-Next, read the guides on [how to get the "green padlock"](https://github.com/lwsjs/local-web-server/wiki). 
+Next, read [how to get the "green padlock"](https://github.com/lwsjs/local-web-server/wiki).
