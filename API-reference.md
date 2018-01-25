@@ -14,6 +14,9 @@ const server = localWebServer.listen({
   websocket: 'src/websocket-server.js'
 })
 // secure, SPA server with listening websocket now ready on port 8050
+
+// Stop listening when/if server is no longer needed
+server.close() 
 ```
 
 * [local-web-server](#module_local-web-server)
