@@ -43,3 +43,9 @@ To inspect the active config (merged from all sources) at any point, run:
 ```sh
 $ ws --config
 ```
+
+To use a config file other than the default, run: 
+
+```
+$ ws --config-file something.js
+```
