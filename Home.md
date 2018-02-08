@@ -6,7 +6,7 @@ Feel free to edit this wiki.
 * [Launch a secure HTTPS development web server](https://github.com/lwsjs/local-web-server/wiki/How-to-launch-a-secure-local-web-server-(HTTPS))
     * [How to get the "green padlock" using the built-in certificate](https://github.com/lwsjs/local-web-server/wiki/How-to-get-the-%22green-padlock%22-using-the-built-in-certificate)
     * [How to get the "green padlock" using a new self-signed certificate](https://github.com/lwsjs/local-web-server/wiki/How-to-get-the-%22green-padlock%22-with-a-new-self-signed-certificate)
-    * [How to redirect all HTTP requests to HTTPS](https://github.com/lwsjs/local-web-server/wiki/How-to-proxy-all-HTTP-requests-to-HTTPS)
+    * [How to proxy all HTTP requests to HTTPS](https://github.com/lwsjs/local-web-server/wiki/How-to-proxy-all-HTTP-requests-to-HTTPS)
 * [Configuration Management](https://github.com/lwsjs/local-web-server/wiki/Configuration-Management)
 * [Using middleware](https://github.com/lwsjs/local-web-server/wiki/Using-middleware)
 * [Verbose output](https://github.com/lwsjs/local-web-server/wiki/Verbose-output)
