@@ -1,20 +1,15 @@
-While we wait for the Nodejs core to include HTTP2 support you can experiment with the protocol using the [lws-http2](https://github.com/lwsjs/http2) server module.
+***This feature requires node version 8.4.0 or above***
 
-1. Navigate into to your project
+As an HTTP2 server must always be secure (else modern browsers will ignore it), launching an HTTP2 server is identical to [launching an HTTPS server](https://github.com/lwsjs/local-web-server/wiki/How-to-launch-a-secure-local-web-server-(HTTPS)) with the one exception, you additionally set the `--http2` flag.
 
-    ```
-    $ cd example-project
-    ```
+So, typical usage looks the same. Launch HTTP2 using the built-in SSL certificate:
 
-1. Assuming you already installed local-web-server, next install [lws-http2](https://github.com/lwsjs/http2).
+```
+$ ws --http2
+```
 
-    ```
-    $ npm install lws-http2 --save-dev
-    ```
+Launch using your own private key and certificate:
 
-1. Launch an HTTP2 server by passing the module name `lws-http2` to `--server` (the `lws-` prefix is optional).
-
-    ```
-    $ ws --server http2
-    Serving at http://mbp.local:8000, http://127.0.0.1:8000, http://192.168.0.100:8000
-    ```
+```
+$ ws --http2 --key my-key.pem --cert my-cert.pem
+```
