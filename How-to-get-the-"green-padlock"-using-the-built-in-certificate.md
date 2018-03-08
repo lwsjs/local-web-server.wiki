@@ -18,6 +18,10 @@ You must add the new certificate to your machine's trusted certificate store. On
 1. Import the certificate
 1. Open it and select "Always trust"
 
+### Trust the Certificate (Ubuntu)
+
+Follow the instructions at https://leehblue.com/add-self-signed-ssl-google-chrome-ubuntu-16-04/ to trust a certificate on Ubuntu
+
 ### Trust the Certificate (Chrome for Windows)
 Follow the instructions at http://www.nullalo.com/en/chrome-how-to-install-self-signed-ssl-certificates/
 tl;dr:
