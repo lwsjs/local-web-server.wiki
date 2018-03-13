@@ -17,7 +17,7 @@ Feel free to edit this wiki.
 
 ## Tutorials
 
-* [How to serve a Single Page Application](https://github.com/lwsjs/local-web-server/wiki/How-to-serve-a-Single-Page-Application-(SPA))
+* [How to serve a Single Page Application (SPA)](https://github.com/lwsjs/local-web-server/wiki/How-to-serve-a-Single-Page-Application-(SPA))
 * [How to rewrite URLs to local or remote destinations](https://github.com/lwsjs/local-web-server/wiki/How-to-rewrite-URLs-to-local-or-remote-destinations)
 * [How to create a mock response](https://github.com/lwsjs/local-web-server/wiki/How-to-create-a-mock-response)
     * [How to create an asynchronous mock response](https://github.com/lwsjs/local-web-server/wiki/How-to-create-an-asynchronous-mock-response)
