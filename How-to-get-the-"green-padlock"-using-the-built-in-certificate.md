@@ -10,13 +10,23 @@ Possible locations:
 * local-web-server is installed locally
     * `./node_modules/lws/ssl/lws-cert.pem`
 
+#### Node Version Manager
+If you're using [`nvm`](https://github.com/creationix/nvm), your installation directory may be different.
+1. `$ nvm which current`
+2. `$ open` that directory
+3. Follow back that directory until you get to your active version directory (`v#.##.#`)
+4. Go to `./lib/node_modules/local-web-server/node_modules/lws/ssl`
+
+If you're using the default NVM install location, you can also just run:
+`$ open ~/.nvm/versions/node/v8.11.1/lib/node_modules/local-web-server/node_modules/lws/ssl/`
+
 ### Trust the certificate (macOS)
 
 You must add the new certificate to your machine's trusted certificate store. On macOS, this is done via the Keychain Assistant.
 
 1. Open Keychain Assistant
-1. Import the certificate
-1. Open it and select "Always trust"
+2. Import the certificate
+3. Open it and select "Always trust"
 
 ### Trust the Certificate (Ubuntu)
 
