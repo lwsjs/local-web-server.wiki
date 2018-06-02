@@ -1,4 +1,4 @@
-This example will serve your current project as a static web site.
+This example will serve your working directory as a static web site.
 
 1. Instal local-web-server to get the `ws` command.
 
