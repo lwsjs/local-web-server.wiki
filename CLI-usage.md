@@ -1,14 +1,13 @@
-```
-local-web-server
+<pre><code><u>local-web-server</u>
 
   The modular web server for productive full-stack development.
 
-Synopsis
+<u>Synopsis</u>
 
   $ ws <options>
   $ ws command <options>
 
-Server Options
+<u>Server Options</u>
 
   Options set on the server.
 
@@ -31,14 +30,14 @@ Server Options
   --ciphers string           Optional cipher suite specification, replacing the default.
   --secure-protocol string   Optional SSL method to use, default is "SSLv23_method".
 
-Extension Options
+<u>Extension Options</u>
 
   --stack path ...   Construct a middleware stack using the modules provided.
   --server path      Custom server factory, e.g. lws-http2
   --websocket path   A path to a websocket module
   --view path        A path to a custom view module
 
-Middleware stack
+<u>Middleware stack</u>
 
   ↓ BasicAuth        Password-protect a server using Basic Authentication.
   ↓ BodyParser       Parses the request body, making `ctx.request.body` available to downstream middleware.
@@ -57,7 +56,7 @@ Middleware stack
   ↓ Static           Serves static files.
   ↓ Index            Serves directory listings.
 
-Middleware options
+<u>Middleware options</u>
 
   --auth.user string             Basic authentication username
   --auth.pass string             Basic authentication password
@@ -88,7 +87,7 @@ Middleware options
   --index.hidden                 Show hidden files.
   --index.view name              Display mode, either `tiles` or `details`. Defaults to tiles.
 
-View options
+<u>View options</u>
 
   --verbose, -v        Outputs a highly verbose JSON stream containing debug information. Intended
                        as a datasource for custom views.
@@ -97,16 +96,16 @@ View options
   --verbose.exclude    One or more regular expressions describing which event keys to exclude from
                        verbose output. Implies --verbose.
 
-Misc Options
+<u>Misc Options</u>
 
   --help, -h               Print these usage instructions.
   --version                Print the version number.
   --config-file, -c file   Config filename to use, defaults to "lws.config.js".
   --config                 Print the active config.
 
-Commands
+<u>Commands</u>
 
   middleware-list   Print available middleware
 
   Project home: https://github.com/lwsjs/local-web-server
-```
+<pre><code>
