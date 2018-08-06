@@ -102,6 +102,7 @@
   --version                Print the version number.
   --config-file, -c file   Config filename to use, defaults to "lws.config.js".
   --config                 Print the active config.
+  --open, -o               Automatically open the default system browser.
 
 <u>Commands</u>
 
