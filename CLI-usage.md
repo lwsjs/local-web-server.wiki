@@ -4,8 +4,8 @@
 
 <u>Synopsis</u>
 
-  $ ws <options>
-  $ ws command <options>
+  $ ws &lt;options&gt;
+  $ ws &lt;command&gt; &lt;options&gt;
 
 <u>Server Options</u>
 
