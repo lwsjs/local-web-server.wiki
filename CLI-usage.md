@@ -50,7 +50,7 @@
   ↓ Blacklist        Forbid access to sensitive or private resources.
   ↓ ConditionalGet   Support for HTTP Conditional requests.
   ↓ Mime             Customise the mime-type returned with any static resource.
-  ↓ Cors             Support for HTTP Range Requests.
+  ↓ Range            Support for HTTP Range Requests.
   ↓ MockResponse     Mock a response for any given request.
   ↓ SPA              Support for Single Page Applications.
   ↓ Static           Serves static files.
