@@ -12,7 +12,7 @@ Feel free to edit this wiki.
 * [Using middleware](https://github.com/lwsjs/local-web-server/wiki/Using-middleware)
 * [Verbose output](https://github.com/lwsjs/local-web-server/wiki/Verbose-output)
 * [How to distribute with your project](https://github.com/lwsjs/local-web-server/wiki/how-to-distribute-local-web-server-with-your-project)
-* [How to use local-web-server programmatically](https://github.com/lwsjs/local-web-server/wiki/API-reference)
+* [How to use local-web-server programmatically](https://github.com/lwsjs/local-web-server/wiki/API-reference) (API Reference)
 * [CLI usage options](https://github.com/lwsjs/local-web-server/wiki/CLI-usage)
 
 ## Tutorials
