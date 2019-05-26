@@ -34,7 +34,7 @@ Hello
 
 ## Middleware options
 
-You can parameterise middleware by adding a `optionDefinitions` method which should return one or more `option definitions`. This example defines an option called `message` which will be a string.
+You can parameterise middleware by adding an `optionDefinitions` method which returns one or more [`OptionDefinition`](https://github.com/75lb/command-line-args/blob/master/doc/option-definition.md) objects. This example defines an option called `message` which will be a string.
 
 ```js
 module.exports = MiddlewareBase => class Example extends MiddlewareBase {
@@ -51,7 +51,7 @@ module.exports = MiddlewareBase => class Example extends MiddlewareBase {
 }
 ```
 
-If you view the `ws` usage guide you will now see your middleware and middleware options listed.
+If you view the `ws` usage guide you will now see your middleware and its options listed under "Middleware stack" and "Middleware options".
 
 ```
 $ ws --stack mw-example.js --help
@@ -122,7 +122,7 @@ Convention within middleware modules is to send a `middleware.*.config` key with
 module.exports = MiddlewareBase => class Example extends MiddlewareBase {
   middleware (options) {
     return (ctx, next) => {
-      this.emit('verbose', 'middleware.example.config', { message })
+      this.emit('verbose', 'middleware.example.config', { message: options.message })
       ctx.response.body = options.message
     }
   }
