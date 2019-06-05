@@ -109,4 +109,4 @@
   middleware-list   Print available middleware
 
   Project home: https://github.com/lwsjs/local-web-server
-<pre><code>
+</code></pre>
