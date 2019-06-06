@@ -1,4 +1,4 @@
-Feel free to edit this wiki. 
+Local-web-server is a distribution of [lws](https://github.com/lwsjs/lws) bundled with a "starter pack" of useful middleware.
 
 ## The Basics
 
