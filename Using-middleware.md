@@ -2,7 +2,7 @@ Each incoming request passes through the middleware stack configured for your se
 
 ## Built-in middleware stack
 
-If you do *not* set the `--stack` options the following default stack will be used. It is intended to cover the majority of typical development needs.
+If you do *not* supply a custom stack via the `--stack` option the following default stack will be used. It is designed to cater for typical web development.
 
 | Name               | Description |
 | ------------------ | ---- |
@@ -17,7 +17,6 @@ If you do *not* set the `--stack` options the following default stack will be us
 | ↓ [Conditional Get](https://github.com/lwsjs/conditional-get) | Support for HTTP Conditional requests.|
 | ↓ [Mime](https://github.com/lwsjs/mime) | Customise the mime-type returned with any static resource.|
 | ↓ [Compress](https://github.com/lwsjs/compress) | Compress responses using gzip.|
-| ↓ [Mock Response](https://github.com/lwsjs/mock-response) | Mock a response for any given request.|
 | ↓ [SPA](https://github.com/lwsjs/spa) | Support for Single Page Applications.|
 | ↓ [Static](https://github.com/lwsjs/static) | Serves static files.|
 | ↓ [Index](https://github.com/lwsjs/index) | Serves directory listings.|
@@ -28,7 +27,7 @@ Local-web-server uses [Koa](https://github.com/koajs/koa/) for its middleware st
 
 ## Using a personalised stack
 
-A personalised stack can be created by passing middleware module names to `--stack`. If all you need is to serve static files, the following command is all you need.
+A personalised stack can be created by passing middleware module names or paths to `--stack`. If all you need is to serve static files, the following command is all you need.
 
 ```
 $ ws --stack lws-static
@@ -63,7 +62,7 @@ Serving at http://mbp.local:8000, http://127.0.0.1:8000, http://192.168.0.100:80
 
 ## Middleware order
 
-Middleware order is significant. An incoming request is processed by each middleware in turn, in the order they were supplied to `--stack`. For example, if you are using a middleware which processes the body of a request then it must be placed downstream of the middleware which parses the body of a request (typically `lws-body-parser`). If you are experiencing unexpected issues with your stack, double-check middleware is supplied in the correct order.
+Middleware order is significant. An incoming request is processed by each middleware in turn, in the order they were supplied to `--stack`. For example, if you are using a middleware which processes the body of a request then it must be placed downstream of the middleware which parses the body of a request (typically `lws-body-parser`). **If you are experiencing unexpected issues with your stack, double-check middleware is supplied in the correct order.**
 
 ## Middleware options
 
