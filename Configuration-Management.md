@@ -111,11 +111,10 @@ $ ws --config
 
 Options set on the command-line take precedence. 
 
-$ ws --spa precedence.html --config
-
 ```
+$ ws --spa precedence.html --port 9090 --config
 {
-  port: 8000,
+  port: 9090,
   moduleDir: [ '/Users/lloyd/Documents/lwsjs/local-web-server', '.' ],
   modulePrefix: 'lws-',
   stack: MiddlewareStack [
