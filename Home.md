@@ -37,4 +37,4 @@ Local-web-server is a distribution of [lws](https://github.com/lwsjs/lws) bundle
 
 ## Plugins
 
-* [Plugin list](https://github.com/lwsjs/local-web-server/wiki/Plugin-list)
+* [lws modules on npm](https://npms.io/search?q=lws)
