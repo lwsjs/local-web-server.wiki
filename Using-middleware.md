@@ -114,4 +114,3 @@ If you have a requirement not covered by the built-in middleware you can add you
 
 * [How to create a middleware module](https://github.com/lwsjs/local-web-server/wiki/Creating-middleware)
     * [How to access the body of an incoming request](https://github.com/lwsjs/local-web-server/wiki/How-to-access-the-body-of-an-incoming-request)
-* [How to create a websocket module](https://github.com/lwsjs/local-web-server/wiki/How-to-create-a-websocket-module)
