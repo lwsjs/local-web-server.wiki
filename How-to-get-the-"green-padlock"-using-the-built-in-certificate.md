@@ -1,17 +1,17 @@
-Tested on Chrome on macOS. Feel free to add instructions to this page for Windows, Linux or other browsers.
+# macOS
 
-### Locate the built-in certificate
+## 1. Locate the built-in certificate
 
-Possible locations:
+*If local-web-server is installed globally.*
 
-* local-web-server is installed globally
-    * `/usr/local/lib/node_modules/local-web-server/node_modules/lws/ssl/lws-cert.pem` on macOS and Linux.
-    * `%AppData%\npm\node_modules` on Windows 7+
-* local-web-server is installed locally
-    * `./node_modules/lws/ssl/lws-cert.pem`
+* `/usr/local/lib/node_modules/local-web-server/node_modules/lws/ssl/lws-cert.pem`.
 
-#### Node Version Manager
-If you're using [`nvm`](https://github.com/creationix/nvm), your installation directory may be different.
+*If local-web-server is installed locally.*
+
+* `./node_modules/lws/ssl/lws-cert.pem`
+
+*If you're using [`nvm`](https://github.com/creationix/nvm) (Node Version Manager).*
+
 1. `$ nvm which current`
 2. `$ open` that directory
 3. Follow back that directory until you get to your active version directory (`v#.##.#`)
@@ -20,21 +20,74 @@ If you're using [`nvm`](https://github.com/creationix/nvm), your installation di
 If you're using the default NVM install location, you can also just run:
 `$ open ~/.nvm/versions/node/v8.11.1/lib/node_modules/local-web-server/node_modules/lws/ssl/`
 
-### Trust the certificate (macOS)
+## 2. Trust the certificate
 
-You must add the new certificate to your machine's trusted certificate store. On macOS, this is done via the Keychain Assistant.
+You must add the new certificate to your machine's trusted certificate store via the Keychain Assistant.
 
 1. Open Keychain Assistant
 2. Import the certificate
 3. Open it and select "Always trust"
 
-### Trust the Certificate (Ubuntu)
+## 3. Launch the secure server
 
-Follow the instructions at https://leehblue.com/add-self-signed-ssl-google-chrome-ubuntu-16-04/ to trust a certificate on Ubuntu
+```
+$ ws --https
+Serving at https://mbp.local:8000, https://127.0.0.1:8000, https://192.168.0.100:8000
+```
 
-### Trust the Certificate (Chrome for Windows)
-Follow the instructions at http://www.nullalo.com/en/chrome-how-to-install-self-signed-ssl-certificates/
-tl;dr:
+If you navigate to `https://127.0.0.1:8000` you will now see the green lock.
+
+# Linux
+
+## 1. Locate the built-in certificate
+
+*If local-web-server is installed globally.*
+
+* `/usr/local/lib/node_modules/local-web-server/node_modules/lws/ssl/lws-cert.pem`.
+
+*If local-web-server is installed locally.*
+
+* `./node_modules/lws/ssl/lws-cert.pem`
+
+*If you're using [`nvm`](https://github.com/creationix/nvm) (Node Version Manager).*
+
+1. `$ nvm which current`
+2. `$ open` that directory
+3. Follow back that directory until you get to your active version directory (`v#.##.#`)
+4. Go to `./lib/node_modules/local-web-server/node_modules/lws/ssl`
+
+If you're using the default NVM install location, you can also just run:
+`$ open ~/.nvm/versions/node/v8.11.1/lib/node_modules/local-web-server/node_modules/lws/ssl/`
+
+## 2. Trust the certificate
+
+Follow the instructions at https://leehblue.com/add-self-signed-ssl-google-chrome-ubuntu-16-04/ to trust a certificate on Ubuntu.
+
+## 3. Launch the secure server
+
+```
+$ ws --https
+Serving at https://mbp.local:8000, https://127.0.0.1:8000, https://192.168.0.100:8000
+```
+
+If you navigate to `https://127.0.0.1:8000` you will now see the green lock.
+
+# Windows
+
+## 1. Locate the built-in certificate
+
+*If local-web-server is installed globally.*
+
+* `%AppData%\npm\node_modules` on Windows 7+
+
+*If local-web-server is installed locally.*
+
+* `./node_modules/lws/ssl/lws-cert.pem`
+
+## 2. Trust the certificate
+
+Follow the instructions at http://www.nullalo.com/en/chrome-how-to-install-self-signed-ssl-certificates/.
+
   1. Start your local web server in https mode and browse to the site
   1. Click `Advanced > Proceed to localhost (unsafe)`
   1. Press F12 to open dev tools
@@ -48,7 +101,7 @@ tl;dr:
   1. Click "OK", then "Next", then "Finish"
   1. Restart Chrome
 
-### Launch the secure server
+## 3. Launch the secure server
 
 ```
 $ ws --https
