@@ -14,26 +14,28 @@ Local-web-server is a distribution of [lws](https://github.com/lwsjs/lws) bundle
 * [How to use local-web-server programmatically (API Reference)](https://github.com/lwsjs/local-web-server/wiki/API-reference)
 * [CLI usage options](https://github.com/lwsjs/local-web-server/wiki/CLI-usage)
 
-## Tutorials
+## Default stack tutorials
 
-* [How to serve a Single Page Application (SPA)](https://github.com/lwsjs/local-web-server/wiki/How-to-serve-a-Single-Page-Application-(SPA))
-* [How to rewrite URLs to local or remote destinations](https://github.com/lwsjs/local-web-server/wiki/How-to-rewrite-URLs-to-local-or-remote-destinations)
-* [How to create a mock response](https://github.com/lwsjs/local-web-server/wiki/How-to-create-a-mock-response)
-    * [How to create an asynchronous mock response](https://github.com/lwsjs/local-web-server/wiki/How-to-create-an-asynchronous-mock-response)
-    * [How to mock a RESTful API](https://github.com/lwsjs/local-web-server/wiki/How-to-prototype-a-REST-API-using-Mock-Responses)
-    * [How to mock a Server-Sent Events (SSE) service](https://github.com/lwsjs/local-web-server/wiki/How-to-mock-a-Server-Sent-Events-(SSE)-service)
-* [How to output an access log](https://github.com/lwsjs/local-web-server/wiki/How-to-output-an-access-log)
-* [How to visualise access logs with third-party tools](https://github.com/lwsjs/local-web-server/wiki/How-to-visualise-access-logs-with-third-party-tools)
-* [How to blacklist certain routes](https://github.com/lwsjs/local-web-server/wiki/How-to-blacklist-certain-routes)
-* [How to customise mime types](https://github.com/lwsjs/local-web-server/wiki/How-to-customise-response-MIME-types)
-* [How to configure Cross-Origin Resource Sharing (CORS)](https://github.com/lwsjs/local-web-server/wiki/How-to-configure-Cross-Origin-Resource-Sharing-(CORS))
-* [How to use HTTP Conditional Requests](https://github.com/lwsjs/local-web-server/wiki/How-to-use-HTTP-Conditional-Requests)
-* [How to password-protect a server using Basic Authentication](https://github.com/lwsjs/local-web-server/wiki/How-to-password-protect-a-server-using-Basic-Authentication)
+| Name               | Description |
+| ------------------ | ---- |
+| ↓ [Basic Auth](https://github.com/lwsjs/basic-auth) | [How to password-protect a server using Basic Authentication](https://github.com/lwsjs/local-web-server/wiki/How-to-password-protect-a-server-using-Basic-Authentication). |
+| ↓ [Body Parser](https://github.com/lwsjs/body-parser) | [How to access the body of an incoming request](https://github.com/lwsjs/local-web-server/wiki/How-to-access-the-body-of-an-incoming-request) |
+| ↓ [Request Monitor](https://github.com/lwsjs/request-monitor) | |
+| ↓ [Log](https://github.com/lwsjs/log) | [How to output an access log](https://github.com/lwsjs/local-web-server/wiki/How-to-output-an-access-log)<br>[How to visualise access logs with third-party tools](https://github.com/lwsjs/local-web-server/wiki/How-to-visualise-access-logs-with-third-party-tools) |
+| ↓ [Cors](https://github.com/lwsjs/cors) | [How to configure Cross-Origin Resource Sharing (CORS)](https://github.com/lwsjs/local-web-server/wiki/How-to-configure-Cross-Origin-Resource-Sharing-(CORS)) |
+| ↓ [Json](https://github.com/lwsjs/json) | Pretty-prints JSON responses. |
+| ↓ [Rewrite](https://github.com/lwsjs/rewrite) | [How to rewrite URLs to local or remote destinations](https://github.com/lwsjs/local-web-server/wiki/How-to-rewrite-URLs-to-local-or-remote-destinations) |
+| ↓ [Blacklist](https://github.com/lwsjs/blacklist) | [How to blacklist certain routes](https://github.com/lwsjs/local-web-server/wiki/How-to-blacklist-certain-routes) |
+| ↓ [Conditional Get](https://github.com/lwsjs/conditional-get) | [How to use HTTP Conditional Requests](https://github.com/lwsjs/local-web-server/wiki/How-to-use-HTTP-Conditional-Requests) |
+| ↓ [Mime](https://github.com/lwsjs/mime) | [How to customise mime types](https://github.com/lwsjs/local-web-server/wiki/How-to-customise-response-MIME-types) |
+| ↓ [Compress](https://github.com/lwsjs/compress) | Compress responses using gzip.|
+| ↓ [SPA](https://github.com/lwsjs/spa) | [How to serve a Single Page Application (SPA)](https://github.com/lwsjs/local-web-server/wiki/How-to-serve-a-Single-Page-Application-(SPA)) |
+| ↓ [Static](https://github.com/lwsjs/static) | Serves static files.|
+| ↓ [Index](https://github.com/lwsjs/index) | Serves directory listings.|
 
 ## Extending
 
 * [How to create a middleware module](https://github.com/lwsjs/local-web-server/wiki/Creating-middleware)
-    * [How to access the body of an incoming request](https://github.com/lwsjs/local-web-server/wiki/How-to-access-the-body-of-an-incoming-request)
 
 ## Plugins
 
