@@ -102,7 +102,6 @@ $ ws --default-stack
   'lws-conditional-get',
   'lws-mime',
   'lws-compress',
-  'lws-mock-response',
   'lws-spa',
   'lws-static',
   'lws-index' ]
