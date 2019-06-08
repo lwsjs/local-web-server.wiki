@@ -91,7 +91,7 @@ module.exports = {
 If you need reminding of the built-in middleware modules names (in order to pass one or more of them to `--stack`), you can print them with this command.
 
 ```
-$ ws middleware-list
+$ ws --default-stack
 [ 'lws-body-parser',
   'lws-request-monitor',
   'lws-log',
