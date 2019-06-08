@@ -20,7 +20,7 @@ Local-web-server is a distribution of [lws](https://github.com/lwsjs/lws) bundle
 | ------------------ | ---- |
 | ↓ [Basic Auth](https://github.com/lwsjs/basic-auth) | [How to password-protect a server using Basic Authentication](https://github.com/lwsjs/local-web-server/wiki/How-to-password-protect-a-server-using-Basic-Authentication). |
 | ↓ [Body Parser](https://github.com/lwsjs/body-parser) | [How to access the body of an incoming request](https://github.com/lwsjs/local-web-server/wiki/How-to-access-the-body-of-an-incoming-request) |
-| ↓ [Request Monitor](https://github.com/lwsjs/request-monitor) | |
+| ↓ [Request Monitor](https://github.com/lwsjs/request-monitor) | Feeds traffic information to the `--verbose` output. |
 | ↓ [Log](https://github.com/lwsjs/log) | [How to output an access log](https://github.com/lwsjs/local-web-server/wiki/How-to-output-an-access-log)<br>[How to visualise access logs with third-party tools](https://github.com/lwsjs/local-web-server/wiki/How-to-visualise-access-logs-with-third-party-tools) |
 | ↓ [Cors](https://github.com/lwsjs/cors) | [How to configure Cross-Origin Resource Sharing (CORS)](https://github.com/lwsjs/local-web-server/wiki/How-to-configure-Cross-Origin-Resource-Sharing-(CORS)) |
 | ↓ [Json](https://github.com/lwsjs/json) | Pretty-prints JSON responses. |
