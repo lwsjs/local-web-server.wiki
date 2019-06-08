@@ -1,31 +1,35 @@
+*These docs are for local-web-server v3, see an earlier revision for v2*
+
 Local-web-server uses `Koa` as its middleware engine so first I recommend reading the [Koa guide to writing middleware](https://github.com/koajs/koa/blob/master/docs/guide.md).
 
 ## Create a middleware module
 
-This is the minimum code to create a middleware module. A middleware module should export a function which returns a class extending `MiddlewareBase` (a superclass supplied by `ws`). The only required method is `middleware` which is passed the active `ws` configuration and must return a Koa middleware function. 
+This is the minimum code required to create a middleware module. A middleware module should export a class with a `middleware` method. The method is passed the active `ws` configuration and must return a Koa middleware function. 
 
 This example sets the response body to `'Hello'`. Save it to a file named `mw-example.js`.
 
 ```js
-module.exports = MiddlewareBase => class Example extends MiddlewareBase {
-  middleware (options) {
-    return (ctx, next) => {
+class Example {
+  middleware () {
+    return (ctx) => {
       ctx.response.body = 'Hello'
     }
   }
 }
+
+module.exports = Example
 ```
 
-## Use a module
+## Use the middleware module
 
-Launch your stack with the following command. By setting `--stack` you override the [built-in stack](https://github.com/lwsjs/local-web-server/wiki/Using-middleware#built-in-middleware-stack) with the middleware supplied. 
+Test your module by running the following command. By setting `--stack` you override the [built-in stack](https://github.com/lwsjs/local-web-server/wiki/Using-middleware#built-in-middleware-stack) with the middleware supplied. 
 
 ```
 $ ws --stack mw-example.js
 Serving at http://mbp.local:8100, http://127.0.0.1:8100, http://192.168.0.100:8100
 ```
 
-Test you get the expected response.
+Check you get the expected response.
 
 ```
 $ curl http://127.0.0.1:8100
@@ -34,24 +38,26 @@ Hello
 
 ## Middleware options
 
-You can parameterise middleware by adding an `optionDefinitions` method which returns one or more [`OptionDefinition`](https://github.com/75lb/command-line-args/blob/master/doc/option-definition.md) objects. This example defines an option called `message` which will be a string.
+You can parameterise middleware by adding an `optionDefinitions` method which returns one or more [`OptionDefinition`](https://github.com/75lb/command-line-args/blob/master/doc/option-definition.md) objects. Let's add an `optionDefinitions` method to our `Example` class which defines an option called `message` which will be a string.
 
 ```js
-module.exports = MiddlewareBase => class Example extends MiddlewareBase {
+class Example {
   optionDefinitions () {
     return [
       { name: 'message', type: String, description: 'A message to print.'}
     ]
   }
-  middleware (options) {
-    return (ctx, next) => {
+  middleware () {
+    return (ctx) => {
       ctx.response.body = 'Hello'
     }
   }
 }
+
+module.exports = Example
 ```
 
-If you view the `ws` usage guide you will now see your middleware and its options listed under "Middleware stack" and "Middleware options".
+If you view the `ws` usage guide with the example module loaded you'll see your middleware and its options listed under "Middleware stack" and "Middleware options".
 
 ```
 $ ws --stack mw-example.js --help
@@ -62,18 +68,20 @@ $ ws --stack mw-example.js --help
 We can use the `--message` value to customise our response body. 
 
 ```js
-module.exports = MiddlewareBase => class Example extends MiddlewareBase {
+class Example {
   optionDefinitions () {
     return [
       { name: 'message', type: String, description: 'A message to print.'}
     ]
   }
-  middleware (options) {
-    return (ctx, next) => {
-      ctx.response.body = options.message
+  middleware (config) {
+    return (ctx) => {
+      ctx.response.body = config.message
     }
   }
 }
+
+module.exports = Example
 ```
 
 Now, we can configure our middleware to respond with a different message. 
@@ -83,7 +91,7 @@ $ ws --stack mw-example.js --message "🦆 🦆 🦆"
 Serving at http://mbp.local:8100, http://127.0.0.1:8100, http://192.168.0.100:8100
 ```
 
-Test we receive the correct response.
+Check we receive the new, parameterised response.
 
 ```
 $ curl http://127.0.0.1:8100
@@ -92,41 +100,44 @@ $ curl http://127.0.0.1:8100
 
 ## Description 
 
-Notice how in the `--help` output your middleware is described as *`<description required>`*. To set a description, define a `description` method which returns a string.
+Notice how in the `--help` output the description field for your middleware is empty. To set a description, define a `description` method which returns a string.
 
 ```js
-module.exports = MiddlewareBase => class Example extends MiddlewareBase {
+class Example {
   description () {
     return 'Demonstrating how a response can be controlled by config or command line.'
   }
+
   optionDefinitions () {
     return [
       { name: 'message', type: String, description: 'A message to print.'}
     ]
   }
-  middleware (options) {
-    return (ctx, next) => {
-      ctx.response.body = options.message
+  middleware (config) {
+    return (ctx) => {
+      ctx.response.body = config.message
     }
   }
 }
+
+module.exports = Example
 ```
 
 ## Verbose events
 
 To send debug information to the `--verbose` output, you can emit a `verbose` event from any method within the module passing a key and value.
 
-Convention within middleware modules is to send a `middleware.*.config` key with the active config.
-
 ```js
-module.exports = MiddlewareBase => class Example extends MiddlewareBase {
-  middleware (options) {
-    return (ctx, next) => {
-      this.emit('verbose', 'middleware.example.config', { message: options.message })
-      ctx.response.body = options.message
+class Example {
+  middleware () {
+    return function (ctx) {
+      this.emit('verbose', 'middleware.example.message', 'Responding with Hello')
+      ctx.response.body = 'Hello.'
     }
   }
 }
+
+module.exports = Example
 ```
 
 ## Share
