@@ -103,10 +103,11 @@
 
   --help, -h               Print these usage instructions.
   --version                Print the version number.
-  --config-file, -c <u>file</u>   Config filename to use, defaults to "lws.config.js".
+  --config-file, -c <u>file</u>   Filename to retrieve stored config from. Defaults to "lws.config.js".
   --config                 Print the active config.
   --open, -o               Automatically open the default system browser.
-
+  --default-stack          Print the default middleware stack. Any of these built-in middlewares are
+                           available to use in a custom stack.
 
   Project home: <u>https://github.com/lwsjs/local-web-server</u>
 </code></pre>
