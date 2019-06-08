@@ -1,6 +1,6 @@
 *These docs are for local-web-server v3, see an earlier revision for v2*
 
-Local-web-server uses `Koa` as its middleware engine so first I recommend reading the [Koa guide to writing middleware](https://github.com/koajs/koa/blob/master/docs/guide.md).
+Local-web-server uses [Koa](https://github.com/koajs/koa/) as its middleware engine so I recommend familiarising with the [Koa guide to writing middleware](https://github.com/koajs/koa/blob/master/docs/guide.md).
 
 ## Create a middleware module
 
@@ -130,7 +130,7 @@ To send debug information to the `--verbose` output, you can emit a `verbose` ev
 ```js
 class Example {
   middleware () {
-    return function (ctx) {
+    return (ctx) => {
       this.emit('verbose', 'middleware.example.message', 'Responding with Hello')
       ctx.response.body = 'Hello.'
     }
@@ -138,6 +138,48 @@ class Example {
 }
 
 module.exports = Example
+```
+
+## Chaining middleware
+
+When chaining multiple custom middlewares, be sure each calls `next()` to trigger the next middleware in the stack.
+
+For example.
+
+```js
+class One {
+  middleware () {
+    return (ctx, next) => {
+      ctx.response.body = 'Hello '
+      next()
+    }
+  }
+}
+
+module.exports = One
+```
+
+```js
+class Two {
+  middleware () {
+    return (ctx, next) => {
+      ctx.response.body += 'there.'
+      next()
+    }
+  }
+}
+
+module.exports = Two
+```
+
+Launch a server with both middleware in the stack.
+
+```
+$ ws --stack one.js two.js
+Listening on http://mba4.local:8000, http://127.0.0.1:8000, http://192.168.0.200:8000
+
+$ curl http://127.0.0.1:8000
+Hello there.
 ```
 
 ## Share
