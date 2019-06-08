@@ -1,3 +1,7 @@
+* [macOS](#macos)
+* [Linux](#linux)
+* [Windows](#windows)
+
 # macOS
 
 ## 1. Locate the built-in certificate
