@@ -35,6 +35,12 @@ Local-web-server is a distribution of [lws](https://github.com/lwsjs/lws) bundle
 | ↓ [Static](https://github.com/lwsjs/static) | Serves static files.|
 | ↓ [Index](https://github.com/lwsjs/index) | Serves directory listings.|
 
+## Other middleware plugins
+
+| Name               | Description |
+| ------------------ | ---- |
+| [Redirect](https://github.com/lwsjs/redirect) | Perform a 302 Redirect if the request URL matches a specified regular expression. |
+
 ## Extending
 
 * [How to create a middleware module](https://github.com/lwsjs/local-web-server/wiki/Creating-middleware)
