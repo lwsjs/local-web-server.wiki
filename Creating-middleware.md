@@ -185,3 +185,5 @@ Hello there.
 ## Share
 
 That's it! Reuse your middleware between projects, publish it on npm and share with the world.
+
+**If publishing your middleware as an npm package, be sure to include the `lws-middleware` keyword so it appears on [the official middleware list](https://npms.io/search?q=keywords%3Alws-middleware).**
