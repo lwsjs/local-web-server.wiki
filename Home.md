@@ -1,8 +1,8 @@
 *Feel free to edit this wiki. If something is missing or not clear, please raise a ticket.*
 
-Local-web-server is a distribution of [lws](https://github.com/lwsjs/lws) bundled with a "starter pack" of useful middleware.
-
 ## The Basics
+
+Local-web-server is a distribution of [lws](https://github.com/lwsjs/lws) bundled with a "starter pack" of useful middleware.
 
 * [Launch a simple HTTP development web server](https://github.com/lwsjs/local-web-server/wiki/How-to-launch-a-development-web-server)
 * [Launch a secure HTTPS development web server](https://github.com/lwsjs/local-web-server/wiki/How-to-launch-a-secure-local-web-server-(HTTPS))
