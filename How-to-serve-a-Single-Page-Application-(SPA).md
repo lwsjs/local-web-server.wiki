@@ -9,7 +9,7 @@ By default, requests for typical SPA paths (e.g. `/user/1`, `/login`) return `40
 
 *If a static file is requested (e.g. `/css/style.css`) then serve it, if not (e.g. `/login`) then serve the specified SPA file and handle the route client-side.*
 
-### Custom static file test
+### Custom asset test
 
 By default, any path containing a `.` (full stop) is considered a static file. To change this, pass a regular expression to `--spa.asset-test`.
 
@@ -17,4 +17,14 @@ For example, this command will treat only files ending with `.json` as a static 
 
 ```
 $ ws --spa index.html --spa.asset-test '\.json$'
+```
+
+### Filesystem asset test
+
+If the `--spa.asset-test` regular expression becomes too complicated use `--spa.asset-test-fs`. This option will use disk I/O to identify an asset file. This option is less efficient but more reliable than `spa.asset-test`.
+
+If the file exists on disk, `ws` will serve it else return the SPA. If specified, `spa.asset-test` will be ignored.
+
+```
+$ ws --spa index.html --spa.asset-test-fs
 ```
