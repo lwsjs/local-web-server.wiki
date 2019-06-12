@@ -32,7 +32,7 @@ Local-web-server is a distribution of [lws](https://github.com/lwsjs/lws) bundle
 | ↓ [Mime](https://github.com/lwsjs/mime) | [How to customise mime types](https://github.com/lwsjs/local-web-server/wiki/How-to-customise-response-MIME-types) |
 | ↓ [Compress](https://github.com/lwsjs/compress) | Compress responses using gzip.|
 | ↓ [SPA](https://github.com/lwsjs/spa) | [How to serve a Single Page Application (SPA)](https://github.com/lwsjs/local-web-server/wiki/How-to-serve-a-Single-Page-Application-(SPA)) |
-| ↓ [Static](https://github.com/lwsjs/static) | Serves static files.|
+| ↓ [Static](https://github.com/lwsjs/static) | [How to serve static files](https://github.com/lwsjs/local-web-server/wiki/How-to-serve-static-files) |
 | ↓ [Index](https://github.com/lwsjs/index) | Serves directory listings.|
 
 ## Other middleware plugins
