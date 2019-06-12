@@ -1,6 +1,6 @@
 <pre><code><u>local-web-server</u>
 
-  A modular HTTP, HTTPS and HTTP2 command-line web server for personalised, full-stack web development.
+  A lean, modular web server for rapid full-stack development.
 
 <u>Synopsis</u>
 
