@@ -39,7 +39,7 @@ Local-web-server is a distribution of [lws](https://github.com/lwsjs/lws) bundle
 
 | Name               | Description |
 | ------------------ | ---- |
-| [Redirect](https://github.com/lwsjs/redirect) | Perform a 302 Redirect if the request URL matches a specified regular expression. |
+| [Redirect](https://github.com/lwsjs/redirect) | Perform a 302 Redirect if the requested URL matches a specified regular expression. |
 
 ## Extending
 
