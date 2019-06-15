@@ -10,7 +10,7 @@ The config file (`lws.config.js` by default) should look something like this:
 module.exports = {
   rewrite: [
     {
-      from: '/resources/*',
+      from: '/resources/(.*)',
       to: 'http://remote-api.org:8080/resources/$1'
     }
   ],
@@ -32,7 +32,7 @@ const sharedOptions = require('shared-options')
 const options = Object.assign({}, sharedOptions, {
   rewrite: [
     {
-      from: '/resources/*',
+      from: '/resources/(.*)',
       to: `http://${remoteAPI}/resources/$1`
     }
   ]
