@@ -78,7 +78,7 @@ $ ws --config
 }
 ```
 
-Create this config file.
+Create this config file, save as `lws.config.js`.
 
 ```js
 module.exports = {
@@ -109,7 +109,7 @@ $ ws --config
 }
 ```
 
-Options set on the command-line take precedence. 
+Options set on the command-line take precedence. Here you can see both `spa` (set in the config file) and `port` (set by the built-in defaults) have been overwritten by command line arg values.
 
 ```
 $ ws --spa precedence.html --port 9090 --config
