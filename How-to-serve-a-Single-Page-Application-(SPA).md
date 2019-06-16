@@ -23,7 +23,7 @@ $ ws --spa index.html --spa.asset-test '\.json$'
 
 If the `--spa.asset-test` regular expression becomes too complicated use `--spa.asset-test-fs`. This option will use disk I/O to identify an asset file. This option is less efficient but more reliable than `spa.asset-test`.
 
-If the file exists on disk, `ws` will serve it else return the SPA. If specified, `spa.asset-test` will be ignored.
+If the file exists on disk, `ws` will serve it else return the SPA. If also specified, `spa.asset-test` will be ignored.
 
 ```
 $ ws --spa index.html --spa.asset-test-fs
