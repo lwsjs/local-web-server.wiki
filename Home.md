@@ -44,6 +44,7 @@ Local-web-server is a distribution of [lws](https://github.com/lwsjs/lws) bundle
 ## Extending
 
 * [How to create a middleware module](https://github.com/lwsjs/local-web-server/wiki/Creating-middleware)
+* [How to create a Websocket server](https://github.com/lwsjs/local-web-server/wiki/How-to-create-a-Websocket-server)
 
 ## Plugins
 
