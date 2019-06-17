@@ -88,3 +88,8 @@ Sending: Wow, that's great
 Received: Client clicked the button
 Sending: Wow, that's great
 ```
+
+## See also
+
+* [How to create a middleware module](https://github.com/lwsjs/local-web-server/wiki/Creating-middleware)
+* [Middleware plugin API](https://github.com/lwsjs/lws/blob/master/doc/middleware-plugin.md)
