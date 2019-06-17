@@ -49,3 +49,9 @@ Local-web-server is a distribution of [lws](https://github.com/lwsjs/lws) bundle
 ## Plugins
 
 * [lws middleware plugins on npm](https://npms.io/search?q=keywords%3Alws-middleware)
+
+## API Reference
+
+* [Lws](https://github.com/lwsjs/lws/blob/master/doc/lws.md)
+* [Middleware plugin](https://github.com/lwsjs/lws/blob/master/doc/middleware-plugin.md)
+* [View plugin](https://github.com/lwsjs/lws/blob/master/doc/view-plugin.md)
