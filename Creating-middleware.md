@@ -149,9 +149,9 @@ For example.
 ```js
 class One {
   middleware () {
-    return (ctx, next) => {
+    return async (ctx, next) => {
       ctx.response.body = 'Hello '
-      next()
+      await next()
     }
   }
 }
@@ -162,9 +162,9 @@ module.exports = One
 ```js
 class Two {
   middleware () {
-    return (ctx, next) => {
+    return async (ctx, next) => {
       ctx.response.body += 'there.'
-      next()
+      await next()
     }
   }
 }
