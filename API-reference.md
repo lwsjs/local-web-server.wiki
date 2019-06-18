@@ -3,7 +3,7 @@
 Trival example: 
 
 ```js
-const LocalWebServer = require('../')
+const LocalWebServer = require('local-web-server')
 const ws = LocalWebServer.create({
   port: 9000,
   directory: 'public'
