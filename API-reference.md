@@ -13,5 +13,5 @@ const ws = LocalWebServer.create({
 // curl http://localhost:9000
 
 /* shut down */
-lws.server.close()
+ws.server.close()
 ```
