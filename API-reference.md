@@ -1,4 +1,7 @@
-[Please see the lws API docs](https://github.com/lwsjs/lws/blob/master/doc/lws.md). The local-web-server programmatic API is identical to lws, the only difference being that local-web-server has a default stack while lws does not.
+[Please see the lws API docs](https://github.com/lwsjs/lws/blob/master/doc/lws.md). The local-web-server programmatic API is identical to lws with two differences:
+
+1. local-web-server [has a default middleware stack](https://github.com/lwsjs/local-web-server/blob/master/index.js#L14) while lws does not.
+2. local-web-server [adds itself to the plugin module search path](https://github.com/lwsjs/local-web-server/blob/master/index.js#L13), meaning when you type `--stack lws-static` it will search first the current working directory then the local-web-server installation for `lws-static`.
 
 Trival example: 
 
