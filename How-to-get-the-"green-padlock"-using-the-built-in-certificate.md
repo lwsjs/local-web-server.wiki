@@ -1,3 +1,5 @@
+These instructions apply to Google Chrome. 
+
 * [macOS](#macos)
 * [Linux](#linux)
 * [Windows](#windows)
@@ -26,7 +28,7 @@ If you're using the default NVM install location, you can also just run:
 
 ## 2. Trust the certificate
 
-You must add the new certificate to your machine's trusted certificate store via the Keychain Assistant.
+You must add the certificate to your machine's trusted certificate store via the Keychain Assistant.
 
 1. Open Keychain Assistant
 2. Import the certificate
