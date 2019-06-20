@@ -24,7 +24,7 @@ Re-route the entire directory structure under `/css/` to `/build/css/` (this rew
 $ ws --rewrite '/css/(.*) -> /build/css/$1'
 ```
 
-### Proxied requests
+## Remote targets
 
 If the `to` URL contains a remote host, local-web-server will act as a proxy fetching and responding with the remote resource.
 
@@ -38,9 +38,23 @@ Map local requests for repo data to the Github API:
 $ ws --rewrite '/:user/repos/:name -> https://api.github.com/repos/:user/:name'
 ```
 
-## Config
+## Multiple rules
 
-Rewrite rules are stored in config as an array of `{ from: string, to: string }` objects.
+To specify multiple rules on the command line you can supply either a list of values:
+
+```
+$ ws --rewrite '.xhtml -> .html' '/posts/:id -> /data/:id.json'
+```
+
+Or set the `--rewrite` option multiple times. Both have the same effect.
+
+```
+$ ws --rewrite '.xhtml -> .html' --log.format stats --rewrite '/posts/:id -> /data/:id.json'
+```
+
+## Usage in stored config
+
+Rewrite rules should be stored in the config file as an array of `{ from: string, to: string }` objects.
 
 ```js
 module.exports = {
@@ -50,5 +64,30 @@ module.exports = {
     { from: "/broken/(.*)", "to": "http://localhost:9999" },
     { from: "/:user/repos/:name", "to": "https://api.github.com/repos/:user/:name" }
   ]
+}
+```
+
+## Debugging
+
+To filter the verbose output to show only rewrite activity, set `--verbose.include middleware.rewrite`.
+
+```
+$ ws --rewrite '/posts/:id -> /data/:id.json' --verbose.include middleware.rewrite
+{
+  'middleware.rewrite.config': { rewrite: [ { from: '/posts/:id', to: '/data/:id.json' } ] }
+}
+```
+
+Now, when you make requests e.g...
+
+```
+$ curl http://127.0.0.1:8000/posts/10
+```
+
+...you will see a JSON stream of debug information output from the server.
+
+```
+{
+  'middleware.rewrite.local': { from: '/posts/10', to: '/data/10.json' }
 }
 ```
