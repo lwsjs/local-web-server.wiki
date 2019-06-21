@@ -18,6 +18,8 @@ Local-web-server is a distribution of [lws](https://github.com/lwsjs/lws) bundle
 
 ## Default stack tutorials
 
+This table shows each middleware in the default stack, in order, with a link to a usage tutorial.
+
 | Name               | Description |
 | ------------------ | ---- |
 | ↓ [Basic Auth](https://github.com/lwsjs/basic-auth) | [How to password-protect a server using Basic Authentication](https://github.com/lwsjs/local-web-server/wiki/How-to-password-protect-a-server-using-Basic-Authentication). |
