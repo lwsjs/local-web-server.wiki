@@ -37,9 +37,12 @@ Local-web-server is a distribution of [lws](https://github.com/lwsjs/lws) bundle
 
 ## Other middleware plugins
 
+These are not part of the default middleware stack but can be added to a custom stack.
+
 | Name               | Description |
 | ------------------ | ---- |
 | [Redirect](https://github.com/lwsjs/redirect) | Perform a 302 Redirect if the requested URL matches a specified regular expression. |
+| [Error Detail](https://github.com/lwsjs/err-detail) | Includes the error stack trace in the response. |
 
 ## Extending
 
