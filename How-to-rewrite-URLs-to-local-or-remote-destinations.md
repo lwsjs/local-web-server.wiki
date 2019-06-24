@@ -1,6 +1,6 @@
 ## Local targets
 
-Your application requested `/css/style.css` but you'd like to serve `/css/new-theme.css`. The syntax is:
+Your application requested `/css/style.css` but you'd like to serve `/css/new-theme.css` instead. The syntax is:
 
 ```
 $ ws --rewrite '<source route> -> <destination route>'
