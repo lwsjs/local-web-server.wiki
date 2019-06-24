@@ -1,3 +1,5 @@
+***DEPRECATED. The --mocks option and lws-mock-response module were removed in v3.***
+
 If you need a server-side resource or service which doesn't yet exist or is out of reach, the goal of mocks is to enable you to quickly create one.
 
 ## Consuming mock modules
