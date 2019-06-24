@@ -59,7 +59,7 @@ If you publish a middleware module, don't forget to add the `lws-middleware` key
 * [lws middleware plugins on npm](https://npms.io/search?q=keywords%3Alws-middleware)
 ## API Reference
 
-* [Local-web-server](https://github.com/lwsjs/local-web-server/wiki/API-reference)
-* [Lws](https://github.com/lwsjs/lws/blob/master/doc/lws.md)
+* [local-web-server](https://github.com/lwsjs/local-web-server/wiki/API-reference)
+* [lws](https://github.com/lwsjs/lws/blob/master/doc/lws.md)
 * [Middleware plugin](https://github.com/lwsjs/lws/blob/master/doc/middleware-plugin.md)
 * [View plugin](https://github.com/lwsjs/lws/blob/master/doc/view-plugin.md)
