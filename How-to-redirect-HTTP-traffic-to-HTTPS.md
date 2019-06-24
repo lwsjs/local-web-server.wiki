@@ -4,20 +4,22 @@ This is required to satisfy the [Lighthouse audit](https://developers.google.com
 
 HTTP and HTTPS are two separate services runing on separate ports (80 and 443). Therefore, we need to launch two servers - one catching rogue HTTP traffic on port 80, the other serving the main application via HTTPS on port 443.
 
-The HTTP server on port 80 should do nothing but redirect each request to the equivalent path via HTTPS.
+The HTTP server on port 80 should do nothing but redirect each request to the equivalent resource on the HTTPS server.
+
+## Setup
+
+Install local-web-server and [lws-redirect](https://github.com/lwsjs/redirect) (a middleware plugin for redirecting requests).
+
+```
+$ npm install --save-dev local-web-server lws-redirect
+```
 
 ## Redirect HTTP traffic
-
-First, install lws-redirect locally.
-
-```
-$ npm install --save-dev lws-redirect
-```
 
 Launch a server on port 80 with a single redirect rule: redirect everything to HTTPS.
 
 ```
-$ ws --port 80 --stack redirect --redirect 'http -> https'
+$ npx ws --port 80 --stack redirect --redirect 'http -> https'
 ```
 
 Test. Notice the `Location` header correctly returns the same path via HTTPS.
@@ -34,7 +36,7 @@ Connection: keep-alive
 
 ## Main HTTPS server
 
-Launch the main HTTPS server. Any requests made to the other HTTP will be redirected to this HTTPS server.
+Launch the main HTTPS server. Any requests made to the HTTP server above will be redirected to this HTTPS server.
 ```
-$ ws --port 443 --https
+$ npx ws --port 443 --https
 ```
