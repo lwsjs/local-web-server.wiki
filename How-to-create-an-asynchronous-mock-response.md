@@ -1,3 +1,5 @@
+***DEPRECATED. The --mocks option and lws-mock-response modules were removed in v3.***
+
 To make a `response` asynchronous, use a response function which returns a `Promise` which resolves when complete.
 
 ```js
