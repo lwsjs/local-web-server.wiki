@@ -1,3 +1,5 @@
+***DEPRECATED. The --mocks option and lws-mock-response module were removed in v3.***
+
 This example, a RESTful `/users` API, adds responses handling `PUT`, `DELETE` and `POST`.
 
 ```js
