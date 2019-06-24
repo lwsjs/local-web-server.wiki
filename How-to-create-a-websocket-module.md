@@ -1,6 +1,8 @@
+***DEPRECATED. The `--websocket` option and WebSocket modules were removed in v3.***
+
 If your app needs a bi-directional communication channel with the server then WebSockets are the way forward.
 
-**Remember: Websockets are not compatible with HTTP2 therefore will not work with the `--http2` flag.**
+*Remember: Websockets are not compatible with HTTP2 therefore will not work with the `--http2` flag.*
 
 ## Create a WebSocket module
 This is the minimum code required to create a WebSocket server. Only the `websocket` method is required which receives a [`WebSocket.Server`](https://github.com/websockets/ws/blob/master/doc/ws.md#class-websocketserver) instance. This method is not required to return a value. 
