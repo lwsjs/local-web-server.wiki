@@ -17,10 +17,10 @@ $ npm install --save-dev lws-redirect
 Launch a server on port 80 with a single redirect rule: redirect everything to HTTPS.
 
 ```
-$ ws --stack redirect  --port 80 --redirect 'http -> https'
+$ lws --port 80 --stack redirect --redirect 'http -> https'
 ```
 
-Test. Notice the `Location` header returned is https.
+Test. Notice the `Location` header correctly returns the same path via HTTPS.
 
 ```
 $ curl -I http://127.0.0.1/
