@@ -6,7 +6,7 @@ HTTP and HTTPS are two separate services runing on separate ports (80 and 443). 
 
 The HTTP server on port 80 should do nothing but redirect each request to the equivalent path via HTTPS.
 
-## Catch HTTP traffic
+## Redirect HTTP traffic
 
 First, install lws-redirect locally.
 
@@ -17,7 +17,7 @@ $ npm install --save-dev lws-redirect
 Launch a server on port 80 with a single redirect rule: redirect everything to HTTPS.
 
 ```
-$ lws --port 80 --stack redirect --redirect 'http -> https'
+$ ws --port 80 --stack redirect --redirect 'http -> https'
 ```
 
 Test. Notice the `Location` header correctly returns the same path via HTTPS.
@@ -30,4 +30,11 @@ Content-Type: text/html; charset=utf-8
 Content-Length: 67
 Date: Sun, 09 Jun 2019 16:53:38 GMT
 Connection: keep-alive
+```
+
+## Main HTTPS server
+
+Launch the main HTTPS server. Any requests made to the other HTTP will be redirected to this HTTPS server.
+```
+$ ws --port 443 --https
 ```
