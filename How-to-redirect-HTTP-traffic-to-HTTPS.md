@@ -1,4 +1,4 @@
-This is required to satisfy the [Lighthouse audit](https://developers.google.com/web/tools/lighthouse/audits/http-redirects-to-https).
+Required to satisfy this [Lighthouse audit](https://developers.google.com/web/tools/lighthouse/audits/http-redirects-to-https).
 
 ## Summary
 
