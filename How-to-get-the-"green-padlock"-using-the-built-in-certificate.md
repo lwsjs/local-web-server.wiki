@@ -1,4 +1,4 @@
-These instructions apply to Google Chrome. 
+These instructions apply to Google Chrome. If you spot any mistakes please correct them.
 
 * [macOS](#macos)
 * [Linux](#linux)
