@@ -1,12 +1,12 @@
 ## Local targets
 
-Your application requested `/css/style.css` but you'd like to serve `/css/new-theme.css` instead. The syntax is:
+The syntax is:
 
 ```
 $ ws --rewrite '<source route> -> <destination route>'
 ```
 
-For example.
+For example, your application requested `/css/style.css` but you'd like to serve `/css/new-theme.css` instead. 
 
 ```sh
 $ ws --rewrite '/css/style.css -> /css/new-theme.css'
@@ -60,9 +60,25 @@ Rewrite rules should be stored in the config file as an array of `{ from: string
 module.exports = {
   rewrite: [
     { from: "/css/(.*)", "to": "/build/styles/$1" },
-    { from: "/npm/(.*)", "to": "http://registry.npmjs.org/$1" },
-    { from: "/broken/(.*)", "to": "http://localhost:9999" },
     { from: "/:user/repos/:name", "to": "https://api.github.com/repos/:user/:name" }
+  ]
+}
+```
+
+You could vary which backend API service is queried based on environment variable.
+
+```js
+let server = 'dev-api'
+
+if (process.env.ENV === 'STAGING') {
+  server = 'staging-api'
+} else if (process.env.ENV === 'PROD') {
+  server = 'api'
+}
+
+module.exports = {
+  rewrite: [
+    { from: "/v1/(.*)", "to": `https://${server}.example.com/v1/$1` }
   ]
 }
 ```
