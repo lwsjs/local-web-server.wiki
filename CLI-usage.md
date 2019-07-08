@@ -1,4 +1,6 @@
-<pre><code><u>local-web-server</u>
+<pre><code>$ ws --help
+
+<u>local-web-server</u>
 
   A lean, modular web server for rapid full-stack development.
 
