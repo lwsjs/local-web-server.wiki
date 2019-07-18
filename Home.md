@@ -43,7 +43,7 @@ These are not part of the default middleware stack but can be added to a custom 
 
 | Name               | Description |
 | ------------------ | ---- |
-| [Redirect](https://github.com/lwsjs/redirect) | Perform a 302 Redirect if the requested URL matches a specified regular expression.<br>[How to redirect HTTP traffic to HTTPS](https://github.com/lwsjs/local-web-server/wiki/How-to-redirect-HTTP-traffic-to-HTTPS) |
+| [Redirect](https://github.com/lwsjs/redirect) | Perform a 302 Redirect if the requested URL matches a specified regular expression.<br>[How to redirect all HTTP traffic to HTTPS](https://github.com/lwsjs/local-web-server/wiki/How-to-redirect-HTTP-traffic-to-HTTPS) |
 | [Error Detail](https://github.com/lwsjs/err-detail) | Includes the error stack trace in the response. |
 
 ## Extending
