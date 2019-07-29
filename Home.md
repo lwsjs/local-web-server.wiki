@@ -13,6 +13,7 @@ Local-web-server is a distribution of [lws](https://github.com/lwsjs/lws) bundle
 * [Using middleware](https://github.com/lwsjs/local-web-server/wiki/Using-middleware)
 * [Verbose output](https://github.com/lwsjs/local-web-server/wiki/Verbose-output)
 * [How to distribute with your project](https://github.com/lwsjs/local-web-server/wiki/how-to-distribute-local-web-server-with-your-project)
+* [How to launch a browser together with the server](https://github.com/lwsjs/local-web-server/wiki/How-to-launch-a-browser-together-with-the-server)
 * [How to use local-web-server programmatically (API Reference)](https://github.com/lwsjs/local-web-server/wiki/API-reference)
 * [CLI usage options](https://github.com/lwsjs/local-web-server/wiki/CLI-usage)
 
