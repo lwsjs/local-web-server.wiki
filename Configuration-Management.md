@@ -19,17 +19,6 @@ module.exports = {
 }
 ```
 
-Applying a JSDoc type annotation will provide autocomplete in editors that support it:
-
-```js
-/** @type {Partial<import("lws/lib/config")>} */
-const config = {
-    port: 8080,
-}
-
-module.exports = config;
-```
-
 An example of how you might share and merge options:
 
 ```js
