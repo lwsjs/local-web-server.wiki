@@ -56,60 +56,74 @@
 
 <u>Middleware options</u>
 
-  --auth.user <u>string</u>             Basic authentication username
-  --auth.pass <u>string</u>             Basic authentication password
-  --log.format, -f <u>string</u>        Possible values: 'stats', 'logstalgia' or anything defined by
+  --auth.user string             Basic authentication username
+  --auth.pass string             Basic authentication password
+  --log.format, -f string        Possible values: 'stats', 'logstalgia' or anything defined by
                                  https://github.com/expressjs/morgan, typically 'dev', 'combined', 'short',
                                  'tiny' or a custom format (e.g. ':method -> :url')
-  --cors.origin                  `Access-Control-Allow-Origin` value. Default is the request Origin header.
-  --cors.allow-methods           `Access-Control-Allow-Methods` value. Default is
+  --cors.origin string           `Access-Control-Allow-Origin` value. Default is the request Origin header.
+  --cors.allow-methods string    `Access-Control-Allow-Methods` value. Default is
                                  "GET,HEAD,PUT,POST,DELETE,PATCH"
   --cors.credentials             Adds `Access-Control-Allow-Credentials` header.
   --compress, -z                 Serve gzip-compressed resources, where applicable.
-  --compress.threshold <u>number</u>    Minimum response size in bytes to apply compression. Defaults to 1024 bytes.
-  --rewrite, -r <u>expression</u> <u>...</u>   A list of URL rewrite rules. For each rule, separate the 'from' and 'to'
-                                 routes with '->'. Whitespace surrounded the routes is ignored. E.g. '/from ->
-                                 /to'.
-  --blacklist <u>path</u> <u>...</u>           A list of routes to forbid, e.g. `--blacklist "/admin/(.*)" "(.*).php"`
+  --compress.threshold number    Minimum response size in bytes to apply compression. Defaults to 1024.
+  --rewrite, -r expression ...   A list of URL rewrite rules. For each rule, separate the 'from' and 'to'
+                                 routes with '->'. Whitespace surrounding the routes is ignored. E.g. '/from
+                                 -> /to'.
+  --rewrite.keep-secure-attr     On insecure connections (e.g. a plain HTTP server), the default behaviour is
+                                 to remove the `secure` attribute from cookies set by remote targets. Set this
+                                 flag to leave remote `secure` cookies untouched - this may prevent cookies
+                                 functioning correctly if your local server is insecure (i.e. not HTTP2 or
+                                 HTTPS).
+  --blacklist path ...           A list of routes to forbid, e.g. `--blacklist "/admin/(.*)" "(.*).php"`
   --no-conditional-get, -n       Disable Conditional-GET caching. Force-loads resources from disk each
                                  request.
-  --spa, -s <u>file</u>                 Path to a Single Page App, e.g. app.html.
-  --spa.asset-test <u>RegExp</u>        A regular expression to identify an asset file. Defaults to ".", meaning the
+  --spa, -s file                 Path to a Single Page App, e.g. app.html.
+  --spa.asset-test RegExp        A regular expression to identify an asset file. Defaults to ".", meaning the
                                  server will only read from disk if the requested path contains a ".". This
                                  option is more efficient than `spa.asset-test-fs`.
   --spa.asset-test-fs            Use the filesystem to identify an asset file. If the file exists on disk,
                                  serve it else return the SPA. If specified, `spa.asset-test` will be ignored.
                                  This option is less efficient but more reliable than `spa.asset-test`.
-  --directory, -d <u>path</u>           Root directory, defaults to the current directory.
-  --static.maxage <u>number</u>         Cache max-age (in seconds) applied to all static resources served.
+  --directory, -d path           Root directory, defaults to the current directory.
+  --static.maxage number         Cache max-age (in seconds) applied to all resources served.
   --static.defer                 If true, serves after `await next`, allowing any downstream middleware to
                                  respond first.
-  --static.index <u>path</u>            Default file name, defaults to `index.html`.
-  --static.extensions <u>ext</u>        One or more default filename extensions. For example, if you set
+  --static.index path            Default file name, defaults to `index.html`.
+  --static.extensions ext        One or more default filename extensions. For example, if you set
                                  `--static.extensions html` and request `/page` then the server will look for
                                  both `page` and `page.html` on disk, serving the latter.
-  --index.root <u>path</u>              Index root directory, defaults to --directory or the current directory.
+  --index.root path              Index root directory, defaults to the same value as --directory or the
+                                 current directory.
   --index.hidden                 Show hidden files.
-  --index.view <u>name</u>              Display mode, either `tiles` or `details`. Defaults to tiles.
+  --index.view name              Display mode, either `tiles` or `details`. Defaults to tiles.
 
 <u>View options</u>
 
-  --verbose, -v        Outputs a highly verbose JSON stream containing debug information. Intended
-                       as a datasource for custom views.
-  --verbose.include    One or more regular expressions describing which event keys to include in
-                       verbose output. Implies --verbose.
-  --verbose.exclude    One or more regular expressions describing which event keys to exclude from
-                       verbose output. Implies --verbose.
+  --qr network interface       Enables you to quickly launch your web app in a mobile browser by scanning a
+                               QR code. The QR code for the URL of the specified network interface (e.g.
+                               `--qr en0`) is printed. If no interface is specified (`--qr`) it defaults to
+                               printing a QR for the first found private address (e.g. `192.168.0.1`). See
+                               `--list-network-interfaces` for a list of your current network interface
+                               names.
+  --verbose, -v                Outputs a highly verbose JSON stream containing debug information. Intended
+                               as a datasource for custom views.
+  --verbose.include string[]   One or more regular expressions describing which event keys to include in
+                               verbose output. Implies --verbose.
+  --verbose.exclude string[]   One or more regular expressions describing which event keys to exclude from
+                               verbose output. Implies --verbose.
 
 <u>Misc Options</u>
 
-  --help, -h               Print these usage instructions.
-  --version                Print the version number.
-  --config-file, -c <u>file</u>   Filename to retrieve stored config from. Defaults to "lws.config.js".
-  --config                 Print the active config.
-  --open, -o               Automatically open the default system browser.
-  --default-stack          Print the default middleware stack. Any of these built-in middlewares are
-                           available to use in a custom stack.
+  --help, -h                   Print these usage instructions.
+  --version                    Print the version number.
+  --config-file, -c file       Filename to retrieve stored config from. Defaults to "lws.config.js".
+  --config                     Print the active config.
+  --open, -o                   Automatically open the default system browser.
+  --list-network-interfaces    Print a list of available network interfaces. Used in conjunction with
+                               `--qr`.
+  --default-stack              Print the default middleware stack. Any of these built-in middlewares are
+                               available to use in a custom stack.
 
   Project home: <u>https://github.com/lwsjs/local-web-server</u>
 </code></pre>
