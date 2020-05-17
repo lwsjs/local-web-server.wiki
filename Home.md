@@ -9,6 +9,7 @@ Local-web-server is a distribution of [lws](https://github.com/lwsjs/lws) bundle
     * [How to get the "green padlock" using the built-in certificate](https://github.com/lwsjs/local-web-server/wiki/How-to-get-the-%22green-padlock%22-using-the-built-in-certificate)
     * [How to get the "green padlock" using a new self-signed certificate](https://github.com/lwsjs/local-web-server/wiki/How-to-get-the-%22green-padlock%22-with-a-new-self-signed-certificate)
 * [How to launch a secure HTTP2 development web server](https://github.com/lwsjs/local-web-server/wiki/How-to-launch-a-HTTP2-development-web-server)
+* [Open a web app in your mobile browser by scanning a QR code](https://github.com/lwsjs/local-web-server/wiki/Open-a-web-app-in-your-mobile-browser-by-scanning-a-QR-code)
 * [Configuration Management](https://github.com/lwsjs/local-web-server/wiki/Configuration-Management)
 * [Using middleware](https://github.com/lwsjs/local-web-server/wiki/Using-middleware)
 * [Verbose output](https://github.com/lwsjs/local-web-server/wiki/Verbose-output)
