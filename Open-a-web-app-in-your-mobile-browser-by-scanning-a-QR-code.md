@@ -2,7 +2,7 @@ Use the `--qr` option to print a QR code for the desired URL.
 
 ### Example usage
 
-The Default behaviour will print a QR code for the first available Local Area Network IP address. This is typically all you need.
+The default behaviour will print a QR code for the first available Local Area Network IP address. This is typically all you need.
 
 ```
 $ ws --qr
