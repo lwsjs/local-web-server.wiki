@@ -6,13 +6,13 @@ The syntax is:
 $ ws --rewrite '<source route> -> <destination route>'
 ```
 
-For example, your application requested `/css/style.css` but you'd like to serve `/css/new-theme.css` instead. 
+For example, the client requested `/css/style.css` but you'd prefer to serve `/css/new-theme.css` instead. 
 
 ```sh
 $ ws --rewrite '/css/style.css -> /css/new-theme.css'
 ```
 
-Re-route any stylesheet under `/css/` to `/build/css/`. Routes are specified using [path-to-regexp v3](https://github.com/pillarjs/path-to-regexp#parameters) routing syntax. This syntax is virtually identical to [Express v4 routing syntax](https://expressjs.com/en/guide/routing.html) except for wildcard expressions, which should be written as `(.*)` instead of `*`.
+Re-route requests for stylesheets in the `/css` folder to the `/build/css/` folder. Routes are specified using [path-to-regexp v3](https://github.com/pillarjs/path-to-regexp#parameters) routing syntax. This syntax is virtually identical to [Express v4 routing syntax](https://expressjs.com/en/guide/routing.html) except for the wildcard expressions, which should be written as `(.*)` instead of `*`.
 
 ```sh
 $ ws --rewrite '/css/:stylesheet -> /build/css/:stylesheet'
@@ -59,26 +59,31 @@ Rewrite rules should be stored in the config file as an array of `{ from: string
 ```js
 module.exports = {
   rewrite: [
-    { from: "/css/(.*)", "to": "/build/styles/$1" },
-    { from: "/:user/repos/:name", "to": "https://api.github.com/repos/:user/:name" }
+    {
+      from: '/css/(.*)', 
+      to: '/build/styles/$1'
+    },
+    { 
+      from: '/:user/repos/:name', 
+      to: 'https://api.github.com/repos/:user/:name'
+    }
   ]
 }
 ```
 
-You could vary which backend API service is queried based on environment variable.
+You could vary which backend API service is queried based on an environment variable.
 
 ```js
-let server = 'dev-api'
-
-if (process.env.ENV === 'STAGING') {
-  server = 'staging-api'
-} else if (process.env.ENV === 'PROD') {
-  server = 'api'
-}
+const server = process.env.ENV === 'STAGING'
+  ? 'staging-api'
+  : 'api'
 
 module.exports = {
   rewrite: [
-    { from: "/v1/(.*)", "to": `https://${server}.example.com/v1/$1` }
+    {
+      from: '/v1/(.*)', 
+      to: `https://${server}.example.com/v1/$1`
+    }
   ]
 }
 ```
@@ -94,13 +99,13 @@ $ ws --rewrite '/posts/:id -> /data/:id.json' --verbose.include middleware.rewri
 }
 ```
 
-Now, when you make requests e.g...
+Now, when you make requests...
 
 ```
 $ curl http://127.0.0.1:8000/posts/10
 ```
 
-...you will see a JSON stream of debug information output from the server.
+...you will see a JSON stream of debug output from the server.
 
 ```
 {
