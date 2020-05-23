@@ -121,6 +121,8 @@ The lws-rewrite package includes a trivial command-line tool for testing rewrite
 $ npx lws-rewrite <from> <to> <url>
 ```
 
+If the supplied `<url>` matches the `<from>` route then the command's output will be rewritten URL, else the original `<url>`.
+
 ### Examples
 
 _Note: Windows users may need to use double instead of single quotes._  
