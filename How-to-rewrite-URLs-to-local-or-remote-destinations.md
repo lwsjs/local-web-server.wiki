@@ -83,7 +83,7 @@ module.exports = {
 }
 ```
 
-## Debugging
+## Verbose output
 
 To filter the verbose output to show only rewrite activity, set `--verbose.include middleware.rewrite`.
 
@@ -106,4 +106,43 @@ $ curl http://127.0.0.1:8000/posts/10
 {
   'middleware.rewrite.local': { from: '/posts/10', to: '/data/10.json' }
 }
+```
+
+## Debugging
+
+The lws-rewrite package includes a trivial command-line tool for testing rewrite rules. Test an individual rule using this command structure:
+
+```
+$ npx lws-rewrite <from> <to> <url>
+```
+
+### Examples
+
+_Note: Windows users may need to use double instead of single quotes._  
+
+Test a rule rewriting a local path (containing one [named parameter](https://github.com/pillarjs/path-to-regexp#named-parameters)) to a remote server.
+
+```
+$ npx lws-rewrite '/npm/:pkg' 'https://npmjs.org/package/:pkg' '/npm/renamer'
+https://npmjs.org/package/renamer
+```
+
+Test a rule rewriting requests for files in the the `/css/` folder to the `/dist/css/` folder.
+
+```
+$ npx lws-rewrite '/css/(.*)' '/dist/css/$1' '/css/styles.css'
+/dist/css/styles.css
+```
+
+If the supplied url does not match the rule it remains unmodified.
+
+```
+$ npx lws-rewrite '/css/(.*)' '/dist/css/$1' 'public/css/styles.css'
+public/css/styles.css
+```
+
+Optional: add `lws-rewrite` to the dependency tree (if not already present) to speed up npx commands.
+
+```
+$ npm install --save-dev lws-rewrite
 ```
