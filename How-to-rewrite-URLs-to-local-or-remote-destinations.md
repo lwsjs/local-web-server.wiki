@@ -1,3 +1,5 @@
+_Note: For all example commands below, **Windows** users may need to use double instead of single quotes._  
+
 ## Local targets
 
 The syntax is:
@@ -124,8 +126,6 @@ $ npx lws-rewrite <from> <to> <url>
 If the supplied `<url>` matches the `<from>` route then the command's output will be rewritten URL, else the original `<url>`.
 
 ### Examples
-
-_Note: Windows users may need to use double instead of single quotes._  
 
 Test a rule rewriting a local path (containing one [named parameter](https://github.com/pillarjs/path-to-regexp#named-parameters)) to a remote server.
 
