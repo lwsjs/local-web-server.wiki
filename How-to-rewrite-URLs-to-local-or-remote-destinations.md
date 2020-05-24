@@ -148,7 +148,7 @@ $ npx lws-rewrite '/css/(.*)' '/dist/css/$1' 'public/css/styles.css'
 public/css/styles.css
 ```
 
-Optional: add `lws-rewrite` to the dependency tree (if not already present) to speed up npx commands.
+Optional: add `lws-rewrite` to the dependency tree (if not already present) to speed up the above `npx lws-rewrite` commands.
 
 ```
 $ npm install --save-dev lws-rewrite
