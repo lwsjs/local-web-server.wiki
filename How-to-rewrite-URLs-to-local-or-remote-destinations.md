@@ -14,7 +14,7 @@ For example, the client requested `/css/style.css` but you'd prefer to serve `/c
 $ ws --rewrite '/css/style.css -> /css/new-theme.css'
 ```
 
-Re-route requests for stylesheets in the `/css` folder to the `/build/css/` folder. Routes are specified using [path-to-regexp v3](https://github.com/pillarjs/path-to-regexp#parameters) routing syntax. This syntax is virtually identical to [Express v4 routing syntax](https://expressjs.com/en/guide/routing.html) except for the wildcard expressions, which should be written as `(.*)` instead of `*`.
+Re-route requests for stylesheets in the `/css` folder to the `/build/css/` folder. Routes are specified using [path-to-regexp](https://github.com/pillarjs/path-to-regexp#parameters) routing syntax. This syntax is virtually identical to [Express v4 routing syntax](https://expressjs.com/en/guide/routing.html) except for the wildcard expressions, which should be written as `(.*)` instead of `*`.
 
 ```sh
 $ ws --rewrite '/css/:stylesheet -> /build/css/:stylesheet'
