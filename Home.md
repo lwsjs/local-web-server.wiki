@@ -51,8 +51,9 @@ These are not part of the default middleware stack but can be added to a custom 
 ## Extending
 
 * [How to create a middleware module](https://github.com/lwsjs/local-web-server/wiki/Creating-middleware)
-* [How to create a Websocket server](https://github.com/lwsjs/local-web-server/wiki/How-to-create-a-Websocket-server)
 * [How to prototype a REST API](https://github.com/lwsjs/local-web-server/wiki/How-to-prototype-a-REST-API)
+* [How to create a WebSocket server](https://github.com/lwsjs/local-web-server/wiki/How-to-create-a-Websocket-server)
+* [How to mock a Server-Sent Events (SSE) service](https://github.com/lwsjs/local-web-server/wiki/How-to-mock-a-Server-Sent-Events-(SSE)-service)
 
 ## Plugins
 
