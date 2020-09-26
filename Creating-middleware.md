@@ -1,18 +1,21 @@
-*These docs are for local-web-server v3, see an earlier revision for v2*
+*These docs are for local-web-server v3 and above, see an earlier revision for v2*
 
 Local-web-server uses [Koa](https://github.com/koajs/koa/) as its middleware engine so I recommend familiarising with the [Koa guide to writing middleware](https://github.com/koajs/koa/blob/master/docs/guide.md).
 
 ## Create a middleware module
 
-This is the minimum code required to create a middleware module. A middleware module should export a class with a `middleware` method. The method is passed the active `ws` configuration and must return a Koa middleware function. 
+A middleware module should export a class with (at the minimum) a `middleware` method. This method is passed the active `ws` configuration and must return a Koa middleware function.
+
+Please [see here](https://github.com/lwsjs/lws/blob/master/doc/middleware-plugin.md) for the full `Middleware` class documentation.
 
 This example sets the response body to `'Hello'`. Save it to a file named `mw-example.js`.
 
 ```js
 class Example {
-  middleware () {
-    return (ctx) => {
+  middleware (config) {
+    return async (ctx, next) => {
       ctx.response.body = 'Hello'
+      await next()
     }
   }
 }
