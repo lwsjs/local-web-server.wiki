@@ -1,4 +1,5 @@
-_Note: For all example commands below, **Windows** users may need to use double instead of single quotes._  
+_Note 1: For all example commands below, **Windows** users may need to use double instead of single quotes._  
+_Note 2: If you have an issue with `npx ws --rewrite` commands not working correctly, it's an `npx` issue: [see here](https://github.com/lwsjs/local-web-server/issues/158)._  
 
 ## Local targets
 
