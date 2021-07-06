@@ -32,7 +32,7 @@ class SSE {
   }
 }
 
-module.exports = SSE
+export default SSE
 ```
 
 Save the above middleware module as `sse-mock.js` then launch a server.
