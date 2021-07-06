@@ -25,7 +25,7 @@ The easiest way to handle Websocket requests is to use the [websockets/ws](https
       }
     }
 
-    module.exports = Websocket
+    export default Websocket
     ```
 
 3. Now we need a client to test our server. Save this as `index.html`.
