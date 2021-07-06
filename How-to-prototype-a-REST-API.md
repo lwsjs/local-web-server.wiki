@@ -59,7 +59,7 @@ class Users {
   }
 }
 
-module.exports = Users
+export default Users
 ```
 
 3. Launch your REST API.
