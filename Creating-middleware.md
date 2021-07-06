@@ -20,7 +20,7 @@ class Example {
   }
 }
 
-module.exports = Example
+export default Example
 ```
 
 ## Use the middleware module
@@ -57,7 +57,7 @@ class Example {
   }
 }
 
-module.exports = Example
+export default Example
 ```
 
 If you view the `ws` usage guide with the example module loaded you'll see your middleware and its options listed under "Middleware stack" and "Middleware options".
@@ -84,7 +84,7 @@ class Example {
   }
 }
 
-module.exports = Example
+export default Example
 ```
 
 Now, we can configure our middleware to respond with a different message. 
@@ -123,7 +123,7 @@ class Example {
   }
 }
 
-module.exports = Example
+export default Example
 ```
 
 ## Verbose events
@@ -140,7 +140,7 @@ class Example {
   }
 }
 
-module.exports = Example
+export default Example
 ```
 
 ## Chaining middleware
@@ -159,7 +159,7 @@ class One {
   }
 }
 
-module.exports = One
+export default One
 ```
 
 ```js
@@ -172,7 +172,7 @@ class Two {
   }
 }
 
-module.exports = Two
+export default Two
 ```
 
 Launch a server with both middleware in the stack.
