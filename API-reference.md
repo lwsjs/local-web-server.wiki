@@ -6,8 +6,8 @@
 Trival example: 
 
 ```js
-const LocalWebServer = require('local-web-server')
-const ws = LocalWebServer.create({
+import LocalWebServer from 'local-web-server'
+const ws = await LocalWebServer.create({
   port: 9000,
   directory: 'public'
 })
