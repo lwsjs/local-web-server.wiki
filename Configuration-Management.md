@@ -4,7 +4,7 @@ Config files are plain Javascript, giving you freedom to share and merge options
 
 The config file accepts all options listed by `ws --help` except they should be written in "camel case". For example, the `--no-conditional-get` CLI option should be written `noConditionalGet` in the config file, `--cors.allow-methods` becomes `corsAllowMethods` etc.
 
-The config file (`lws.config.js` by default) should look something like this:
+The config file (`lws.config.js`, `lws.config.mjs` or `lws.config.cjs` by default) should look something like this:
 
 ```js
 module.exports = {
