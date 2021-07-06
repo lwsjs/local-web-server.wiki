@@ -34,13 +34,6 @@ $ ws --stack lws-static
 Serving at http://mbp.local:8000, http://127.0.0.1:8000, http://192.168.0.100:8000
 ```
 
-The `lws-` prefix in the module name is optional, the following command works the same.
-
-```
-$ ws --stack static
-Serving at http://mbp.local:8000, http://127.0.0.1:8000, http://192.168.0.100:8000
-```
-
 You may now browse any file in the current folder, e.g. http://127.0.0.1:8000/README.md.
 
 ### Third party middleware
