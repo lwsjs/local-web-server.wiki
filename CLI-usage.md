@@ -56,47 +56,51 @@
 
 <u>Middleware options</u>
 
-  --auth.user string             Basic authentication username
-  --auth.pass string             Basic authentication password
-  --log.format, -f string        Possible values: 'stats', 'logstalgia' or anything defined by
-                                 https://github.com/expressjs/morgan, typically 'dev', 'combined', 'short',
-                                 'tiny' or a custom format (e.g. ':method -> :url')
-  --cors.origin string           `Access-Control-Allow-Origin` value. Default is the request Origin header.
-  --cors.allow-methods string    `Access-Control-Allow-Methods` value. Default is
-                                 "GET,HEAD,PUT,POST,DELETE,PATCH"
-  --cors.credentials             Adds `Access-Control-Allow-Credentials` header.
-  --compress, -z                 Serve gzip-compressed resources, where applicable.
-  --compress.threshold number    Minimum response size in bytes to apply compression. Defaults to 1024.
-  --rewrite, -r expression ...   A list of URL rewrite rules. For each rule, separate the 'from' and 'to'
-                                 routes with '->'. Whitespace surrounding the routes is ignored. E.g. '/from
-                                 -> /to'.
-  --rewrite.keep-secure-attr     On insecure connections (e.g. a plain HTTP server), the default behaviour is
-                                 to remove the `secure` attribute from cookies set by remote targets. Set this
-                                 flag to leave remote `secure` cookies untouched - this may prevent cookies
-                                 functioning correctly if your local server is insecure (i.e. not HTTP2 or
-                                 HTTPS).
-  --blacklist path ...           A list of routes to forbid, e.g. `--blacklist "/admin/(.*)" "(.*).php"`
-  --no-conditional-get, -n       Disable Conditional-GET caching. Force-loads resources from disk each
-                                 request.
-  --spa, -s file                 Path to a Single Page App, e.g. app.html.
-  --spa.asset-test RegExp        A regular expression to identify an asset file. Defaults to ".", meaning the
-                                 server will only read from disk if the requested path contains a ".". This
-                                 option is more efficient than `spa.asset-test-fs`.
-  --spa.asset-test-fs            Use the filesystem to identify an asset file. If the file exists on disk,
-                                 serve it else return the SPA. If specified, `spa.asset-test` will be ignored.
-                                 This option is less efficient but more reliable than `spa.asset-test`.
-  --directory, -d path           Root directory, defaults to the current directory.
-  --static.maxage number         Cache max-age (in seconds) applied to all resources served.
-  --static.defer                 If true, serves after `await next`, allowing any downstream middleware to
-                                 respond first.
-  --static.index path            Default file name, defaults to `index.html`.
-  --static.extensions ext        One or more default filename extensions. For example, if you set
-                                 `--static.extensions html` and request `/page` then the server will look for
-                                 both `page` and `page.html` on disk, serving the latter.
-  --index.root path              Index root directory, defaults to the same value as --directory or the
-                                 current directory.
-  --index.hidden                 Show hidden files.
-  --index.view name              Display mode, either `tiles` or `details`. Defaults to tiles.
+  --auth.user string              Basic authentication username
+  --auth.pass string              Basic authentication password
+  --log.format, -f string         Possible values: 'stats', 'logstalgia' or anything defined by
+                                  https://github.com/expressjs/morgan, typically 'dev', 'combined', 'short',
+                                  'tiny' or a custom format (e.g. ':method -> :url')
+  --cors.origin string            `Access-Control-Allow-Origin` value. Default is the request Origin header.
+  --cors.allow-methods string     `Access-Control-Allow-Methods` value. Default is
+                                  "GET,HEAD,PUT,POST,DELETE,PATCH"
+  --cors.credentials              Adds `Access-Control-Allow-Credentials` header.
+  --cors.opener-policy string     A value for the `Cross-Origin-Opener-Policy` header (specify `unsafe-none`,
+                                  same-origin-allow-popups` or `same-origin`).
+  --cors.embedder-policy string   A value for the `Cross-Origin-Embedder-Policy` header (specify `unsafe-none`
+                                  or `require-corp`).
+  --compress, -z                  Serve gzip-compressed resources, where applicable.
+  --compress.threshold number     Minimum response size in bytes to apply compression. Defaults to 1024.
+  --rewrite, -r expression ...    A list of URL rewrite rules. For each rule, separate the 'from' and 'to'
+                                  routes with '->'. Whitespace surrounding the routes is ignored. E.g. '/from
+                                  -> /to'.
+  --rewrite.keep-secure-attr      When local-web-server is running in plain, insecure HTTP mode (not HTTPS or
+                                  HTTP2), stripping the `secure` attribute from remote, rewrite-target cookies
+                                  is the default behaviour. Set this flag to leave remote `secure` cookies
+                                  untouched - this may prevent cookies functioning correctly when your server
+                                  is plain HTTP.
+  --blacklist path ...            A list of routes to forbid, e.g. `--blacklist "/admin/(.*)" "(.*).php"`
+  --no-conditional-get, -n        Disable Conditional-GET caching. Force-loads resources from disk each
+                                  request.
+  --spa, -s file                  Path to a Single Page App, e.g. app.html.
+  --spa.asset-test RegExp         A regular expression to identify an asset file. Defaults to ".", meaning the
+                                  server will only read from disk if the requested path contains a ".". This
+                                  option is more efficient than `spa.asset-test-fs`.
+  --spa.asset-test-fs             Use the filesystem to identify an asset file. If the file exists on disk,
+                                  serve it else return the SPA. If specified, `spa.asset-test` will be ignored.
+                                  This option is less efficient but more reliable than `spa.asset-test`.
+  --directory, -d path            Root directory, defaults to the current directory.
+  --static.maxage number          Cache max-age (in seconds) applied to all resources served.
+  --static.defer                  If true, serves after `await next`, allowing any downstream middleware to
+                                  respond first.
+  --static.index path             Default file name, defaults to `index.html`.
+  --static.extensions ext         One or more default filename extensions. For example, if you set
+                                  `--static.extensions html` and request `/page` then the server will look for
+                                  both `page` and `page.html` on disk, serving the latter.
+  --index.root path               Index root directory, defaults to the same value as --directory or the
+                                  current directory.
+  --index.hidden                  Show hidden files.
+  --index.view name               Display mode, either `tiles` or `details`. Defaults to tiles.
 
 <u>View options</u>
 
