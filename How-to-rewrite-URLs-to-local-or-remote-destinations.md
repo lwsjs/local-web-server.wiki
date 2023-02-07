@@ -124,6 +124,8 @@ The lws-rewrite package includes a trivial command-line tool for testing rewrite
 $ npx lws-rewrite <from> <to> <url>
 ```
 
+Both `<from>` and `<url>` must be a path (e.g. `/something/index.html`) and not a full URL (e.g. `http://localhost:8000/something/index.html`). `<to>` may be a path or a full URL.
+
 If the supplied `<url>` matches the `<from>` route then the output will be the rewritten URL, else the original `<url>`.
 
 ### Examples
